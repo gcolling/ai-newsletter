@@ -1,0 +1,773 @@
+{
+  "version": 1,
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T14:16:27.733Z",
+  "window": {
+    "from": "2026-11-27T15:10:06.588Z",
+    "to": "2026-11-28T14:16:23.159Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "ch4m34royb",
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "host": "neuralnetworksanddeeplearning.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T19:31:01.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 44.9,
+      "reasons": [
+        "596 points · 417 comments on Hacker News",
+        "Matched: neural nets"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50670757",
+        "points": 596,
+        "comments": 417
+      }
+    },
+    {
+      "id": "trb0yqfsrs",
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "host": "oag.state.va.us",
+      "summary": "",
+      "publishedAt": "2026-11-27T19:42:25.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 40.9,
+      "reasons": [
+        "423 points · 290 comments on Hacker News",
+        "Matched: Grok"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50670855",
+        "points": 423,
+        "comments": 290
+      }
+    },
+    {
+      "id": "gq57v7opfc",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets via a staffer who returned to Apple and \"coercing and threatening\" suppliers that work with both",
+      "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4",
+      "host": "ft.com",
+      "summary": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
+      "publishedAt": "2026-11-27T18:57:47.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 37,
+      "reasons": [
+        "Covered by 2 outlets",
+        "Matched: OpenAI, ChatGPT"
+      ],
+      "also": [
+        {
+          "source": "The Decoder",
+          "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
+          "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/"
+        }
+      ]
+    },
+    {
+      "id": "sa575w1nh6",
+      "title": "I'm Scared of AI",
+      "url": "https://thesoapbox.email/archive/3",
+      "host": "thesoapbox.email",
+      "summary": "",
+      "publishedAt": "2026-11-27T17:45:31.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 34.9,
+      "reasons": [
+        "216 points · 248 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50669561",
+        "points": 216,
+        "comments": 248
+      }
+    },
+    {
+      "id": "965as0d06p",
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "host": "drmahfouz.substack.com",
+      "summary": "",
+      "publishedAt": "2026-11-28T01:32:56.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 34.5,
+      "reasons": [
+        "195 points · 150 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50673521",
+        "points": 195,
+        "comments": 150
+      }
+    },
+    {
+      "id": "7tmsz9o26u",
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+      "host": "latent.space",
+      "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
+      "publishedAt": "2026-11-27T22:19:18.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "industry",
+      "score": 33.9,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "fx8d3u19ny",
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "host": "latent.space",
+      "summary": "November 27, 2026 — How frontier labs buy training data.",
+      "publishedAt": "2026-11-28T03:45:59.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "industry",
+      "score": 33.3,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "2zd3xq14yg",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "host": "xinyadu.github.io",
+      "summary": "",
+      "publishedAt": "2026-11-28T10:37:40.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 31.5,
+      "reasons": [
+        "139 points · 49 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50676390",
+        "points": 139,
+        "comments": 49
+      }
+    },
+    {
+      "id": "oifronpu99",
+      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+      "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/",
+      "host": "infoq.com",
+      "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+      "publishedAt": "2026-11-28T10:08:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 28.9,
+      "reasons": [
+        "Matched: Anthropic, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "99avoex39m",
+      "title": "AI on brink of making online security useless, mathematicians fear",
+      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+      "host": "thetimes.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T11:09:04.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "research",
+      "score": 28.8,
+      "reasons": [
+        "119 points · 163 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50665488",
+        "points": 119,
+        "comments": 163
+      }
+    },
+    {
+      "id": "bnuvpnaq9s",
+      "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/",
+      "host": "infoq.com",
+      "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview.",
+      "publishedAt": "2026-11-28T06:47:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "automation",
+      "score": 28.1,
+      "reasons": [
+        "Matched: MCP"
+      ],
+      "also": []
+    },
+    {
+      "id": "6plmv7j1yp",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "host": "techcrunch.com",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "2hlqrbwpno",
+      "title": "Power operators are using sensors and software to dynamically adjust grid safety limits, boosting existing network capacity amid rising AI-driven energy demand",
+      "url": "https://www.ft.com/content/7db3c2c9-dfad-4b5d-a8dc-aabf6fa87440",
+      "host": "ft.com",
+      "summary": "Operators are using sensors and sophisticated software to eke out more capacity from installed transmission lines as they struggle…",
+      "publishedAt": "2026-11-28T12:40:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 27.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "twe1j3ch88",
+      "title": "Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks",
+      "url": "https://x.com/edwinarbus",
+      "host": "x.com",
+      "summary": "Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage. There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5's launch in June, we d...",
+      "publishedAt": "2026-11-28T03:35:05.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 27.2,
+      "reasons": [
+        "Matched: Anthropic, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "j7r68wo9w0",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "host": "malspark.com",
+      "summary": "",
+      "publishedAt": "2026-11-28T11:57:04.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "policy",
+      "score": 26,
+      "reasons": [
+        "42 points · 18 comments on Hacker News",
+        "Matched: LLM, Hugging Face"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50676752",
+        "points": 42,
+        "comments": 18
+      }
+    },
+    {
+      "id": "fpbn24wxfm",
+      "title": "Embo, which is developing world models for robotics trained on massive amounts of internet video, emerges from stealth with a $110M seed led by a16z",
+      "url": "https://embo.com/introducing-embo",
+      "host": "embo.com",
+      "summary": "Embo is building the next generation of frontier AI models, with a deep understanding of physical reality and fine-grained motor skills.",
+      "publishedAt": "2026-11-28T05:50:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "rll4vxgv2x",
+      "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "url": "https://huggingface.co/papers/2611.34051",
+      "host": "huggingface.co",
+      "summary": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it suffers from training failures during long-context training.",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 25,
+      "reasons": [
+        "134 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 134,
+        "arxivId": "2611.34051"
+      }
+    },
+    {
+      "id": "q1u6ru5bhj",
+      "title": "How the MATCH Act could backfire by barring ASML from its ~350 immersion scanners in China, letting rivals service and reverse engineer them, and hire its staff",
+      "url": "https://lithowar.com/lithography-war/",
+      "host": "lithowar.com",
+      "summary": "At the heart of the AI race, while East and West stockpile advanced processors, a quiet technology battle is under…",
+      "publishedAt": "2026-11-28T02:00:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 24.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "7yh7afbczj",
+      "title": "European Central Bank survey: 44% of employed EU consumers reported using AI weekly at work in August, on par with US peers; 18% used it daily, above US levels",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/european-workers-ai-use-on-par-with-that-of-us-peers-ecb-says",
+      "host": "bloomberg.com",
+      "summary": "Euro-area workers are turning to artificial intelligence at a similar rate as their peers in the US, though obstacles remain…",
+      "publishedAt": "2026-11-27T18:15:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 24.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "7rj7y5qnd9",
+      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+      "url": "https://github.com/skeeto/prospero",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-11-27T20:23:14.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 24.1,
+      "reasons": [
+        "82 points · 36 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50671275",
+        "points": 82,
+        "comments": 36
+      }
+    },
+    {
+      "id": "rcm6wfvpr4",
+      "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "url": "https://huggingface.co/papers/2611.34232",
+      "host": "huggingface.co",
+      "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states.",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 23.6,
+      "reasons": [
+        "113 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 113,
+        "arxivId": "2611.34232"
+      }
+    },
+    {
+      "id": "rvcfw3k0xe",
+      "title": "Q&A with AI researchers Ege Erdil and Daniel Kokotajlo on the odds of an intelligence explosion before 2029, pausing AI, the US antagonizing China, and more",
+      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "host": "dwarkesh.com",
+      "summary": "“If we pause now, people still won't understand what's at stake.”",
+      "publishedAt": "2026-11-27T20:15:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 23.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "5ax695pvmq",
+      "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+      "host": "the-decoder.com",
+      "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem.",
+      "publishedAt": "2026-11-28T11:12:30.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 23.2,
+      "reasons": [
+        "Matched: Deepmind, OpenAI, GPT-6"
+      ],
+      "also": []
+    },
+    {
+      "id": "pe75y3f0xy",
+      "title": "Proactivity Can Read as Sabotage",
+      "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
+      "host": "dbreunig.com",
+      "summary": "Anthropic's trust problem, the perils of proactive models, and why a model's apology isn't evidence of anything.",
+      "publishedAt": "2026-11-27T18:52:00.000Z",
+      "source": {
+        "id": "drew-breunig",
+        "name": "Drew Breunig"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 23,
+      "reasons": [
+        "From a followed writer",
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "66twt7a6nd",
+      "title": "How Fault Tolerance Supports Reliable AI Workflows",
+      "url": "https://blog.n8n.io/fault-tolerance/",
+      "host": "blog.n8n.io",
+      "summary": "Fault tolerance can keep a failed API call from derailing an AI workflow. Learn how to plan recovery without repeating actions that already succeeded.",
+      "publishedAt": "2026-11-27T16:39:41.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 22.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "5r9ggh57e8",
+      "title": "Architectural Patterns for Deterministic AI Pipelines",
+      "url": "https://blog.n8n.io/deterministic-ai/",
+      "host": "blog.n8n.io",
+      "summary": "Learn what deterministic AI is, how it differs from non-deterministic AI, and which architectural patterns make AI pipelines reliable and auditable.",
+      "publishedAt": "2026-11-27T16:33:26.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 22.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "wbk4vzjb9t",
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "url": "https://huggingface.co/papers/2611.34813",
+      "host": "huggingface.co",
+      "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code.",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 21.2,
+      "reasons": [
+        "61 upvotes on Hugging Face",
+        "Matched: Coding Agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 61,
+        "arxivId": "2611.34813"
+      }
+    },
+    {
+      "id": "hjodiz6vg2",
+      "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+      "url": "https://huggingface.co/papers/2611.31619",
+      "host": "huggingface.co",
+      "summary": "A foundation model for time series is pretrained once and then asked to forecast series it has never seen, so the evidence for it is its score on held-out datasets. Such datasets are scarce, and a few public leaderboards carry most comparisons, yet none of them states how small a difference its datasets can detect.",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 21,
+      "reasons": [
+        "59 upvotes on Hugging Face",
+        "Matched: foundation model"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 59,
+        "arxivId": "2611.31619"
+      }
+    },
+    {
+      "id": "rh3xqwv625",
+      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "host": "the-decoder.com",
+      "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs.",
+      "publishedAt": "2026-11-28T13:42:00.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 19.9,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "3cteymn0yi",
+      "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks.",
+      "publishedAt": "2026-11-27T16:05:23.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 18.2,
+      "reasons": [
+        "Matched: OpenAI, AI agent, ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "7uugsc5pgp",
+      "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
+      "url": "https://huggingface.co/papers/2611.34457",
+      "host": "huggingface.co",
+      "summary": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these coarse inputs leave details unspecified and may contain artifacts that should not be reproduced.",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 16.3,
+      "reasons": [
+        "36 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 36,
+        "arxivId": "2611.34457"
+      }
+    },
+    {
+      "id": "bodump69qw",
+      "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
+      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
+      "host": "the-decoder.com",
+      "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rockstar's delayed PC business model is coming under pressure.",
+      "publishedAt": "2026-11-27T15:37:47.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "tools",
+      "score": 16.1,
+      "reasons": [
+        "Matched: coding agents, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "hk1cf914o1",
+      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+      "host": "the-decoder.com",
+      "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates.",
+      "publishedAt": "2026-11-28T10:48:18.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 13.1,
+      "reasons": [
+        "Matched: Deepmind"
+      ],
+      "also": []
+    },
+    {
+      "id": "qsrnnak3oj",
+      "title": "Pydantic AI 2.77.0",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0",
+      "host": "github.com",
+      "summary": "Add SQLite, Postgres and MongoDB backends for ConversationStore, and rename the Pax session store to SqliteSessionStore",
+      "publishedAt": "2026-11-27T23:32:31.000Z",
+      "source": {
+        "id": "gh-pydantic-ai",
+        "name": "Pydantic AI releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 12.2,
+      "reasons": [
+        "New release",
+        "Matched: Pydantic AI"
+      ],
+      "also": [],
+      "release": {
+        "repo": "pydantic/pydantic-ai",
+        "version": "2.77.0"
+      }
+    },
+    {
+      "id": "f1icd70ew4",
+      "title": "Ollama 0.40.19",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+      "host": "github.com",
+      "summary": "inkling2: faster short histories, draft proposals and conv snapshots",
+      "publishedAt": "2026-11-27T21:47:32.000Z",
+      "source": {
+        "id": "gh-ollama",
+        "name": "Ollama releases"
+      },
+      "section": "releases",
+      "topic": "infra",
+      "score": 9.7,
+      "reasons": [
+        "New release",
+        "Matched: Ollama"
+      ],
+      "also": [],
+      "release": {
+        "repo": "ollama/ollama",
+        "version": "0.40.19"
+      }
+    }
+  ]
+}
