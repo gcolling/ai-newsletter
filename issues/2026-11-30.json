@@ -1,0 +1,1172 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T16:59:36.529Z",
+  "window": {
+    "from": "2026-11-29T14:19:01.311Z",
+    "to": "2026-11-30T16:59:32.793Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "l479sy10zf",
+      "title": "People report Claude sabotages any ML-related projects/tasks",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "host": "reddit.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T12:09:28.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 48.2,
+      "reasons": [
+        "728 points · 232 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50698797",
+        "points": 728,
+        "comments": 232
+      }
+    },
+    {
+      "id": "t0fp9hfwtr",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-11-29T19:54:02.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 45.9,
+      "reasons": [
+        "595 points · 513 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50691466",
+        "points": 595,
+        "comments": 513
+      }
+    },
+    {
+      "id": "ls8pyaqtdx",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "host": "joshuawolk.com",
+      "summary": "",
+      "publishedAt": "2026-11-29T23:39:37.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 41,
+      "reasons": [
+        "476 points · 174 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50693649",
+        "points": 476,
+        "comments": 174
+      }
+    },
+    {
+      "id": "jyy9s18014",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://weights-as-code.pages.dev/",
+      "host": "weights-as-code.pages.dev",
+      "summary": "",
+      "publishedAt": "2026-11-30T13:00:19.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 40.9,
+      "reasons": [
+        "315 points · 94 comments on Hacker News",
+        "Matched: LLM, Gemini"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50699217",
+        "points": 315,
+        "comments": 94
+      }
+    },
+    {
+      "id": "qk0wb0dg1y",
+      "title": "Dario Amodei releases a new \"pacing the frontier\" essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "host": "darioamodei.com",
+      "summary": "I started my career as a biologist, hoping to find better treatments for major diseases, including those which had affected my family and me.",
+      "publishedAt": "2026-11-30T13:42:10.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 40.8,
+      "reasons": [
+        "92 points · 93 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50699609",
+        "points": 92,
+        "comments": 93
+      }
+    },
+    {
+      "id": "lvztqr516h",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T12:24:47.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "infra",
+      "score": 39.7,
+      "reasons": [
+        "324 points · 219 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50698903",
+        "points": 324,
+        "comments": 219
+      }
+    },
+    {
+      "id": "4kkjt002dd",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "host": "techcrunch.com",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "publishedAt": "2026-11-30T15:05:53.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 39.6,
+      "reasons": [
+        "Covered by 2 outlets"
+      ],
+      "also": [
+        {
+          "source": "The Verge - AI",
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+        }
+      ]
+    },
+    {
+      "id": "ovz8elyozr",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva/",
+      "host": "latent.space",
+      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "research",
+      "score": 39.6,
+      "reasons": [
+        "From a followed writer",
+        "Matched: MCP"
+      ],
+      "also": []
+    },
+    {
+      "id": "l3fjsho4v1",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "host": "theverge.com",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud…",
+      "publishedAt": "2026-11-30T13:14:30.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 39.2,
+      "reasons": [
+        "Covered by 2 outlets"
+      ],
+      "also": [
+        {
+          "source": "TechCrunch - AI",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        }
+      ]
+    },
+    {
+      "id": "35bbt2omf2",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-11-29T21:46:02.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 37.2,
+      "reasons": [
+        "291 points · 195 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50692564",
+        "points": 291,
+        "comments": 195
+      }
+    },
+    {
+      "id": "mf5xs0lgcc",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "host": "videocardz.com",
+      "summary": "",
+      "publishedAt": "2026-11-30T00:53:27.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "infra",
+      "score": 35.5,
+      "reasons": [
+        "259 points · 221 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50694304",
+        "points": 259,
+        "comments": 221
+      }
+    },
+    {
+      "id": "8wdd83u9s7",
+      "title": "Introducing Mistral Multimodal Embed",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "host": "mistral.ai",
+      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "publishedAt": "2026-11-30T12:00:18.000Z",
+      "source": {
+        "id": "mistral-news",
+        "name": "Mistral AI News"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 34.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: Mistral, open-weight, embedding"
+      ],
+      "also": []
+    },
+    {
+      "id": "ltffxdzpxo",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "host": "simonwillison.net",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.",
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 34.2,
+      "reasons": [
+        "From a followed writer",
+        "Matched: coding agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "3kwlatsy6s",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "host": "ailately.com",
+      "summary": "",
+      "publishedAt": "2026-11-29T18:28:11.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "infra",
+      "score": 34,
+      "reasons": [
+        "308 points · 152 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50690625",
+        "points": 308,
+        "comments": 152
+      }
+    },
+    {
+      "id": "m2eebyv9g9",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "host": "theverge.com",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models.",
+      "publishedAt": "2026-11-30T15:10:04.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 31.6,
+      "reasons": [
+        "Matched: Anthropic, frontier models"
+      ],
+      "also": []
+    },
+    {
+      "id": "p1u1gf6mjg",
+      "title": "Dario Amodei says Anthropic delayed the pretraining of its next model by at least six weeks to January to improve the model's security and alignment",
+      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
+      "host": "reuters.com",
+      "summary": "Anthropic (ANT.O) will adopt a short waiting period before deploying any new frontier models to improve the capabilities of future AI models…",
+      "publishedAt": "2026-11-30T14:05:43.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 31.3,
+      "reasons": [
+        "Matched: Anthropic, frontier models"
+      ],
+      "also": []
+    },
+    {
+      "id": "6qxyowx1qk",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "host": "huggingface.co",
+      "summary": "",
+      "publishedAt": "2026-11-30T13:56:10.000Z",
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 31.3,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "1ueb5kbvs2",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "host": "technologyreview.com",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+      "publishedAt": "2026-11-30T13:00:00.000Z",
+      "source": {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 31.1,
+      "reasons": [
+        "Matched: Mistral, Hugging Face"
+      ],
+      "also": []
+    },
+    {
+      "id": "5mop6g7nwh",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "host": "huggingface.co",
+      "summary": "",
+      "publishedAt": "2026-11-30T11:16:32.000Z",
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face blog"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 30.7,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "92vltdw758",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "host": "huggingface.co",
+      "summary": "",
+      "publishedAt": "2026-11-30T16:17:39.000Z",
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 29.8,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "1ikz4lsur5",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "host": "techcrunch.com",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "publishedAt": "2026-11-30T15:59:45.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 29.8,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "eo756hm2nk",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "host": "huggingface.co",
+      "summary": "",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 29.6,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "lv5ho5f2rg",
+      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
+      "host": "infoq.com",
+      "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding.",
+      "publishedAt": "2026-11-30T14:55:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "automation",
+      "score": 29.5,
+      "reasons": [
+        "Matched: LLM, MCP"
+      ],
+      "also": []
+    },
+    {
+      "id": "3z5dxbzd4u",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "host": "arstechnica.com",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "publishedAt": "2026-11-30T14:40:03.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 29.5,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "dmwt8pot2l",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "host": "claude.com",
+      "summary": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "policy",
+      "score": 28.2,
+      "reasons": [
+        "Official announcement",
+        "Matched: Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "lq1jacpt3z",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "host": "techcrunch.com",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "publishedAt": "2026-11-30T16:44:41.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 27.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "d54fllb3xl",
+      "title": "Sources: Apple will pay publishers based on how much of their content is used in Siri AI answers, out of a pool of money Apple has set aside",
+      "url": "https://www.theinformation.com/",
+      "host": "theinformation.com",
+      "summary": "Apple has struck deals with several news publishers allowing it to use their reporting in answers from Siri AI, the iPhone maker announced…",
+      "publishedAt": "2026-11-30T16:40:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "r7fkm6xvn5",
+      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "host": "techcrunch.com",
+      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "publishedAt": "2026-11-30T15:45:19.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 27.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "21z0q0u7ao",
+      "title": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control",
+      "url": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f",
+      "host": "ft.com",
+      "summary": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’",
+      "publishedAt": "2026-11-30T15:40:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "mg9dgyz34o",
+      "title": "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months",
+      "url": "https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/",
+      "host": "reuters.com",
+      "summary": "British Prime Minister Andy Burnham warned on Monday that AI capabilities could advance faster than humans' ability to control them…",
+      "publishedAt": "2026-11-30T15:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "9e0mzrxa4c",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "host": "theverge.com",
+      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The…",
+      "publishedAt": "2026-11-30T15:03:11.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 27.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "moi37u6j19",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "host": "techcrunch.com",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "publishedAt": "2026-11-30T14:23:06.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "tha2b22dnq",
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "host": "interconnects.ai",
+      "summary": "Some things I’ve spent a lot of time on in the last few months.",
+      "publishedAt": "2026-11-30T14:15:28.000Z",
+      "source": {
+        "id": "interconnects",
+        "name": "Interconnects (Nathan Lambert)"
+      },
+      "section": "essays",
+      "topic": "research",
+      "score": 27.4,
+      "reasons": [
+        "From a followed writer",
+        "Matched: post-training"
+      ],
+      "also": []
+    },
+    {
+      "id": "1bcxc2zv1h",
+      "title": "Apple partners with the AP, BBC, CNN, The Guardian, WaPo, Condé, and others to integrate their reporting into Siri AI responses with source attribution links",
+      "url": "http://www.apple.com/newsroom/",
+      "host": "apple.com",
+      "summary": "Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "publishedAt": "2026-11-30T14:15:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "t42uaabwzb",
+      "title": "An internal Google roadmap outlines plans to transform Search into a proactive \"personal knowledge agent\" starting in 2027, moving beyond information retrieval",
+      "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+      "host": "businessinsider.com",
+      "summary": "- AI has already transformed Google Search. Expect even bigger changes.",
+      "publishedAt": "2026-11-30T13:35:38.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 27.2,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "7ffpx4wg9f",
+      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "host": "jack-clark.net",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built…",
+      "publishedAt": "2026-11-30T13:31:36.000Z",
+      "source": {
+        "id": "import-ai",
+        "name": "Import AI (Jack Clark)"
+      },
+      "section": "essays",
+      "topic": "research",
+      "score": 27.2,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "ar0142rvlk",
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "host": "technologyreview.com",
+      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "source": {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "2nvor25tfp",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "host": "techcrunch.com",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "publishedAt": "2026-11-30T16:15:45.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 25.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "cruy4h0dr4",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "host": "techcrunch.com",
+      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "publishedAt": "2026-11-30T14:11:43.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "rrlwo1hfrb",
+      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+      "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+      "host": "infoq.com",
+      "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview.",
+      "publishedAt": "2026-11-30T06:31:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 23.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "b1mko06ifm",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "host": "theverge.com",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down…",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 21.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "c588lu6bs7",
+      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "host": "the-decoder.com",
+      "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement.",
+      "publishedAt": "2026-11-30T14:55:18.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 21.5,
+      "reasons": [
+        "Matched: Anthropic, frontier model"
+      ],
+      "also": []
+    },
+    {
+      "id": "h3lu3arge2",
+      "title": "LangSmith: Stopped runs show cancelled or interrupted",
+      "url": "https://docs.langchain.com/langsmith/changelog#november-23-30-2026",
+      "host": "docs.langchain.com",
+      "summary": "Stopped runs show cancelled or interrupted: Runs you stop on purpose now appear with a cancelled or interrupted status instead of error. The Python and JS SDKs send this status when a consumer closes a stream early, an abort signal fires, or an exception carries an ls_run_status marker, and Claude Agent SDK tracing marks aborted conversations the same way.",
+      "publishedAt": "2026-11-30T16:30:19.000Z",
+      "source": {
+        "id": "langsmith-changelog",
+        "name": "LangSmith changelog"
+      },
+      "section": "automation",
+      "topic": "tools",
+      "score": 19.9,
+      "reasons": [
+        "Matched: Claude, Agent SDK"
+      ],
+      "also": []
+    },
+    {
+      "id": "6zyqn58em5",
+      "title": "Benchmarking Coding Agents on Real API Integration Tasks",
+      "url": "https://blog.postman.com/benchmarking-coding-agents-on-real-api-integration-tasks/",
+      "host": "blog.postman.com",
+      "summary": "Orbit's first benchmark tests how well Claude Code integrates 472 real APIs, comparing accuracy and cost against web search.",
+      "publishedAt": "2026-11-30T16:00:29.000Z",
+      "source": {
+        "id": "postman-blog",
+        "name": "Postman blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 19.8,
+      "reasons": [
+        "Matched: Coding Agents, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "g8fn5opofg",
+      "title": "SUPPORT CYBER JOURNALISM",
+      "url": "https://www.404media.co/support-cyber-journalism/",
+      "host": "404media.co",
+      "summary": "A big CYBER JOURNALISM sale; the outages and AI; and are the iPhones in GTA 6 jailbroken?",
+      "publishedAt": "2026-11-30T15:49:03.000Z",
+      "source": {
+        "id": "404media",
+        "name": "404 Media"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.7,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "lxobdnd9zp",
+      "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
+      "url": "https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321",
+      "host": "theregister.com",
+      "summary": "Generative apps' share grew fivefold on one network over 18 months, with uploads accounting for 30%",
+      "publishedAt": "2026-11-30T15:30:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.7,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "6lxpbaax82",
+      "title": "Microsoft keeps Agent Framework offline after malware mess",
+      "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+      "host": "theregister.com",
+      "summary": "Credential-stealing PyPI releases trigger cleanup warnings, but there's still no timetable for restoring repo access",
+      "publishedAt": "2026-11-30T14:45:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 17.5,
+      "reasons": [
+        "Matched: Agent Framework"
+      ],
+      "also": []
+    },
+    {
+      "id": "7yi4xcitgi",
+      "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+      "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+      "host": "the-decoder.com",
+      "summary": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps from early drafts, and email correspondence to verify that the writing was his own.",
+      "publishedAt": "2026-11-30T14:23:14.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.4,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "5is1dqna0d",
+      "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+      "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+      "host": "the-decoder.com",
+      "summary": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder.",
+      "publishedAt": "2026-11-30T13:57:13.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.3,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "s08stifsqm",
+      "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "host": "the-decoder.com",
+      "summary": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google. The article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder.",
+      "publishedAt": "2026-11-30T13:56:35.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 17.3,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "kx2ykc1695",
+      "title": "Jensen's 11-day vacation woke people up to the fragility of the AI industry",
+      "url": "https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215",
+      "host": "theregister.com",
+      "summary": "And don't get us started about the nightmare this is going to be for Silicon Valley HR departments",
+      "publishedAt": "2026-11-30T10:15:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 16.5,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "jntxuxnya5",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "host": "the-decoder.com",
+      "summary": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger.",
+      "publishedAt": "2026-11-29T19:04:31.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 15.1,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "6bkf2mfu1d",
+      "title": "Chinese giants use only local tech on best open-weight model to date",
+      "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+      "host": "theregister.com",
+      "summary": "PLUS: Malaysia bans Megaspeed; Australia passes ‘Digital duty of care’ law; Japan’s space agency backdoored; And more!",
+      "publishedAt": "2026-11-30T00:09:45.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 14.2,
+      "reasons": [
+        "Matched: open-weight"
+      ],
+      "also": []
+    },
+    {
+      "id": "lcnwdd8fel",
+      "title": "crewAI 1.15.47",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.47",
+      "host": "github.com",
+      "summary": "Update snapshot and changelog for v1.15.46",
+      "publishedAt": "2026-11-30T13:42:56.000Z",
+      "source": {
+        "id": "gh-crewai",
+        "name": "crewAI releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 13.3,
+      "reasons": [
+        "New release",
+        "Matched: crewAI"
+      ],
+      "also": [],
+      "release": {
+        "repo": "crewAIInc/crewAI",
+        "version": "1.15.47"
+      }
+    },
+    {
+      "id": "m0dpb4cz4z",
+      "title": "OpenHands 1.47.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0",
+      "host": "github.com",
+      "summary": "feat(sidebar): swipe right from the chat edge to open the mobile drawer",
+      "publishedAt": "2026-11-29T21:56:30.000Z",
+      "source": {
+        "id": "gh-openhands",
+        "name": "OpenHands releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 9.7,
+      "reasons": [
+        "New release",
+        "Matched: OpenHands"
+      ],
+      "also": [],
+      "release": {
+        "repo": "OpenHands/OpenHands",
+        "version": "1.47.0"
+      }
+    },
+    {
+      "id": "4wxo5bmo6e",
+      "title": "opencode 2.4.3",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+      "host": "github.com",
+      "summary": "Automations in Desktop: Open Automations from the sidebar or Home to view scheduled and event-driven automations across your servers, see which session each one wakes, and pause, resume, or delete them.",
+      "publishedAt": "2026-11-29T19:38:33.000Z",
+      "source": {
+        "id": "gh-opencode",
+        "name": "opencode releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 9.2,
+      "reasons": [
+        "New release",
+        "Matched: opencode"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anomalyco/opencode",
+        "version": "2.4.3"
+      }
+    }
+  ]
+}
