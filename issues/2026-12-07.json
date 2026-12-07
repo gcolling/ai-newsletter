@@ -1,0 +1,1182 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T17:06:16.307Z",
+  "window": {
+    "from": "2026-12-06T14:28:23.196Z",
+    "to": "2026-12-07T17:06:12.399Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "ngsmf7oz3c",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "host": "simonwillison.net",
+      "summary": "Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.",
+      "publishedAt": "2026-12-07T05:33:18.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 73,
+      "reasons": [
+        "1,047 points · 341 comments on Hacker News",
+        "From a followed writer",
+        "Matched: LLM, Claude"
+      ],
+      "also": [
+        {
+          "source": "gist.github.com",
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        }
+      ],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50783703",
+        "points": 1047,
+        "comments": 341
+      }
+    },
+    {
+      "id": "sd87rri3in",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "host": "hy.tencent.ai",
+      "summary": "",
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "research",
+      "score": 45.2,
+      "reasons": [
+        "960 points · 336 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50784883",
+        "points": 960,
+        "comments": 336
+      }
+    },
+    {
+      "id": "ag4fvgpk8h",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:53:09.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 43.4,
+      "reasons": [
+        "539 points · 157 comments on Hacker News",
+        "Matched: Claude, Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50788769",
+        "points": 539,
+        "comments": 157
+      }
+    },
+    {
+      "id": "nzbk3v5r3g",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "host": "reuters.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T20:29:13.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 43.1,
+      "reasons": [
+        "441 points · 448 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50787397",
+        "points": 441,
+        "comments": 448
+      }
+    },
+    {
+      "id": "fv5cnyha28",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T14:46:23.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 37.1,
+      "reasons": [
+        "356 points · 198 comments on Hacker News",
+        "Matched: OpenAI"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50784182",
+        "points": 356,
+        "comments": 198
+      }
+    },
+    {
+      "id": "1o82tic4eb",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "host": "latent.space",
+      "summary": "A systems thinking approach to AI Engineering",
+      "publishedAt": "2026-12-06T21:52:58.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 33.7,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "fkh3tjkqh8",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-06T22:32:45.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "industry",
+      "score": 33.4,
+      "reasons": [
+        "288 points · 112 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50788570",
+        "points": 288,
+        "comments": 112
+      }
+    },
+    {
+      "id": "dqjhythofh",
+      "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+      "url": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/",
+      "host": "infoq.com",
+      "summary": "In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolation by attaching authority directly to transferable capability objects rather than granting broad ambient permissions. For AI agentic workloads, this mechanism prevents credential leaking (such as OAuth 2 tokens) caused by prompt injection.",
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 32.6,
+      "reasons": [
+        "Matched: AI Agents, Agentic, prompt injection"
+      ],
+      "also": []
+    },
+    {
+      "id": "mou02y6bvg",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "host": "vitalik.eth.limo",
+      "summary": "",
+      "publishedAt": "2026-12-07T07:08:03.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 32.4,
+      "reasons": [
+        "186 points · 55 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50792109",
+        "points": 186,
+        "comments": 55
+      }
+    },
+    {
+      "id": "7lsxptgk63",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "host": "claude.com",
+      "summary": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 32.1,
+      "reasons": [
+        "Official announcement",
+        "Matched: Anthropic, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "maspvodzg4",
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "host": "developers.googleblog.com",
+      "summary": "Testing personal AI agents across simulated weeks and months with stateful simulated users and agentic judges. Meta description: Learn how we evaluate personal AI health agents across simulated weeks and months using virtual clocks, stateful simulated personas, and code-blind agentic judges.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "google-developers",
+        "name": "Google Developers Blog"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 32.1,
+      "reasons": [
+        "Official announcement",
+        "Matched: AI agents, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "5z0w584zqh",
+      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+      "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/",
+      "host": "infoq.com",
+      "summary": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days.",
+      "publishedAt": "2026-12-07T14:31:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 31.4,
+      "reasons": [
+        "Matched: OpenAI, LLM, ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "h7mau8wfpr",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "host": "newyorker.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T13:37:15.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 30,
+      "reasons": [
+        "97 points · 62 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50795092",
+        "points": 97,
+        "comments": 62
+      }
+    },
+    {
+      "id": "px2xihgemx",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "host": "techcrunch.com",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "publishedAt": "2026-12-07T15:47:33.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 29.7,
+      "reasons": [
+        "Matched: OpenAI, ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "hbzmc1n8ah",
+      "title": "Kora Security, which builds security AI agents for customers using pre-built integrations, emerges from stealth with a $20M seed led by Team8 and Striker",
+      "url": "https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/",
+      "host": "forbes.com",
+      "summary": "This voice experience is generated by AI. Learn more.…",
+      "publishedAt": "2026-12-07T15:15:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 29.6,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "eooujjrf3r",
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "host": "jack-clark.net",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subscribe now New benchmark…",
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "source": {
+        "id": "import-ai",
+        "name": "Import AI (Jack Clark)"
+      },
+      "section": "essays",
+      "topic": "research",
+      "score": 29.3,
+      "reasons": [
+        "From a followed writer",
+        "Matched: LLM"
+      ],
+      "also": []
+    },
+    {
+      "id": "nc5r8r2ss0",
+      "title": "Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement \"did the dirty work by spreading rumors\"",
+      "url": "https://x.com/esrtweet",
+      "host": "x.com",
+      "summary": "The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all. That was a blind. Credentials, since you almost certainly don't know who I am. I'm one of the few people who is famous for being a programmer - co-founder of the open sourc...",
+      "publishedAt": "2026-12-07T13:50:03.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 29.3,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "m2gypj09wm",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/",
+      "host": "infoq.com",
+      "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads.",
+      "publishedAt": "2026-12-06T20:07:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 29.3,
+      "reasons": [
+        "Matched: AI Agents, foundation models"
+      ],
+      "also": []
+    },
+    {
+      "id": "947c1ayhtk",
+      "title": "Southeast Asia is now a major AI computing hub for Chinese tech giants like ByteDance, with 29+ of 85 large data centers tied to Chinese ownership or clients",
+      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html?unlocked_article_code=1.WFE.6aXr.DdMidT3O2bVm&smid=url-share",
+      "host": "nytimes.com",
+      "summary": "For years, the United States has blocked sales of powerful artificial intelligence chips to China, hoping to slow the country's development of cutting-edge A.I.",
+      "publishedAt": "2026-12-07T12:25:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 28.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "dz0p2edvsn",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "host": "technologyreview.com",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "source": {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 28.7,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "f6cf5u7f0w",
+      "title": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "host": "bloomberg.com",
+      "summary": "Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various…",
+      "publishedAt": "2026-12-07T17:00:50.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 28,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "9rcsh797o2",
+      "title": "Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, and plans to expand availability to Meta's AI glasses in the coming months",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "host": "about.fb.com",
+      "summary": "Takeaways",
+      "publishedAt": "2026-12-07T14:40:16.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "8x0fvr5h0m",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "host": "arstechnica.com",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "publishedAt": "2026-12-07T14:27:44.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "q05pu5hm8m",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "host": "theverge.com",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling…",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 27.1,
+      "reasons": [
+        "Matched: AI agents, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "ed765febld",
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "host": "theverge.com",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't…",
+      "publishedAt": "2026-12-07T12:30:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "7k8ismsp2p",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "host": "huggingface.co",
+      "summary": "",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 26.1,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "m8x7xghie3",
+      "title": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "host": "cursor.com",
+      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "cursor-changelog",
+        "name": "Cursor changelog"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 26.1,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "fp81mbuotw",
+      "title": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China",
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "host": "cbsnews.com",
+      "summary": "Nvidia made a “secret agreement” in 2020 with the Chinese government that helped state-controlled companies circumvent…",
+      "publishedAt": "2026-12-07T16:40:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 25.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "6677urva4n",
+      "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+      "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+      "host": "infoq.com",
+      "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in.",
+      "publishedAt": "2026-12-07T07:51:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 25.9,
+      "reasons": [
+        "Matched: coding agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "eluoyc2l3h",
+      "title": "Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May",
+      "url": "https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/",
+      "host": "forbes.com",
+      "summary": "Polish agentic startup Viktor's valuation has quadrupled to $2 billion just ten months after its launch.",
+      "publishedAt": "2026-12-07T15:30:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.6,
+      "reasons": [
+        "Matched: AI agent, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "ernr66q2ez",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "host": "techcrunch.com",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.6,
+      "reasons": [
+        "Matched: Vibe-coding"
+      ],
+      "also": []
+    },
+    {
+      "id": "g33ffstahm",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "host": "techcrunch.com",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "publishedAt": "2026-12-07T14:09:15.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "ilw44mh16r",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "host": "techcrunch.com",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "onftpm2sjm",
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "host": "carette.xyz",
+      "summary": "",
+      "publishedAt": "2026-12-06T11:46:49.032Z",
+      "source": {
+        "id": "lobsters-ai",
+        "name": "Lobsters - ai / ml / vibecoding tags"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 23.7,
+      "reasons": [
+        "22 points · 7 comments on Lobsters"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Lobsters",
+        "url": "https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap",
+        "points": 22,
+        "comments": 7
+      }
+    },
+    {
+      "id": "tce7shwhns",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "host": "techcrunch.com",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 22.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "ahj45xkkcv",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "host": "theverge.com",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos…",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 22.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "10y5ro4n9a",
+      "title": "Try again, please: Why coding agents should go back and check their work.",
+      "url": "https://thenewstack.io/coding-agents-try-again/",
+      "host": "thenewstack.io",
+      "summary": "If at first you don’t succeed, try, try again. It’s a saying so old that nobody is quite sure who",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 22.3,
+      "reasons": [
+        "Matched: coding agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "54n04ih6l9",
+      "title": "Relentless positivity in big tech companies",
+      "url": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/",
+      "host": "seangoedecke.com",
+      "summary": "In big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy. As a general rule, you should to try to be as positive as you can at all times. Better yet, you should build a reflex of positivity, so you can react in the right way without having to think about it.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "sean-goedecke",
+        "name": "Sean Goedecke"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 22.1,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "5k7xefewzg",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "host": "blog.github.com",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+      "publishedAt": "2026-12-07T16:54:29.000Z",
+      "source": {
+        "id": "github-blog-ai",
+        "name": "GitHub Blog - AI & ML"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 22,
+      "reasons": [
+        "From a followed writer",
+        "Matched: Copilot, coding agents, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "a9wt1aija8",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "host": "techcrunch.com",
+      "summary": "This was probably inevitable.",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 21.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "4xjwmmspa0",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "host": "techcrunch.com",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 21.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "nxahbi9943",
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+      "host": "the-decoder.com",
+      "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do not affect quantum-resistant standards. Still, the US government asked the labs to pause their work.",
+      "publishedAt": "2026-12-07T09:37:20.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 20.3,
+      "reasons": [
+        "Matched: Anthropic, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "tsx1weihri",
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "host": "the-decoder.com",
+      "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates.",
+      "publishedAt": "2026-12-07T16:09:36.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 19.8,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "59rm4ma78c",
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "host": "the-decoder.com",
+      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security.",
+      "publishedAt": "2026-12-07T15:37:59.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 19.7,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "dujarx47sp",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "host": "techcrunch.com",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "publishedAt": "2026-12-07T13:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 19.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "om84pyf93i",
+      "title": "Gemini CLI 0.72.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "host": "github.com",
+      "summary": "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1",
+      "publishedAt": "2026-12-07T09:17:40.000Z",
+      "source": {
+        "id": "gh-gemini-cli",
+        "name": "Gemini CLI releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 18.2,
+      "reasons": [
+        "New release",
+        "Matched: Gemini"
+      ],
+      "also": [],
+      "release": {
+        "repo": "google-gemini/gemini-cli",
+        "version": "0.72.1"
+      }
+    },
+    {
+      "id": "8zscfgauyg",
+      "title": "State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features",
+      "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
+      "host": "404media.co",
+      "summary": "The comments come after 404 Media tested the new Apple Watch features Live Rewind and Siri Recap, which can constantly listen to people around the wearer. In our tests, it captured conversations in a cafe without peoples’ consent.",
+      "publishedAt": "2026-12-07T15:51:01.000Z",
+      "source": {
+        "id": "404media",
+        "name": "404 Media"
+      },
+      "section": "news",
+      "topic": "tools",
+      "score": 17.7,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "thc6hjr5dl",
+      "title": "Google doubles API prices for Gemini coding models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "host": "theregister.com",
+      "summary": "Carbon and Argon launch discounts expire, with Flash users facing the same jump in January",
+      "publishedAt": "2026-12-07T15:31:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "automation",
+      "score": 17.6,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "psrlipxdxq",
+      "title": "Tech workers say AI means more work, more stress",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+      "host": "theregister.com",
+      "summary": "TechEquity survey finds productivity pressures mounting without the promised efficiency gains",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.3,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "nzn68r446y",
+      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+      "host": "the-decoder.com",
+      "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates to help make the country a global AI hub.",
+      "publishedAt": "2026-12-07T12:04:44.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 16.9,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "lre7raoqtw",
+      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+      "host": "the-decoder.com",
+      "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a \"runner with one leg\" over its renewable energy mandate.",
+      "publishedAt": "2026-12-07T11:30:28.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 16.7,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "a1rh42xa59",
+      "title": "Airbus builds a 'Plan B' for the day AI stops being cheap",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+      "host": "theregister.com",
+      "summary": "Aerospace giant tells The Reg it bakes disaster recovery into every agent, with flesh-and-blood staff as the fallback",
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 16.6,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "j0iouoy5ov",
+      "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+      "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
+      "host": "theregister.com",
+      "summary": "But, hey, it's never too early to start moving to better encryption",
+      "publishedAt": "2026-12-07T11:45:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 14.8,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "iyv0j9rq7w",
+      "title": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+      "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871",
+      "host": "theregister.com",
+      "summary": "PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more!",
+      "publishedAt": "2026-12-07T00:32:33.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 14.3,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "ehymdhoocg",
+      "title": "HF Transformers 5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "host": "github.com",
+      "summary": "Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder.",
+      "publishedAt": "2026-12-07T17:05:26.000Z",
+      "source": {
+        "id": "gh-transformers",
+        "name": "HF Transformers releases"
+      },
+      "section": "releases",
+      "topic": "models",
+      "score": 14,
+      "reasons": [
+        "New release",
+        "Matched: embeddings"
+      ],
+      "also": [],
+      "release": {
+        "repo": "huggingface/transformers",
+        "version": "5.27.0"
+      }
+    },
+    {
+      "id": "6a3qny1f16",
+      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+      "host": "the-decoder.com",
+      "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value.",
+      "publishedAt": "2026-12-06T17:34:57.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 12.7,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "owc2f0n4wp",
+      "title": "OpenHands 1.50.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0",
+      "host": "github.com",
+      "summary": "feat(settings): show running OpenHands package versions",
+      "publishedAt": "2026-12-07T10:23:17.000Z",
+      "source": {
+        "id": "gh-openhands",
+        "name": "OpenHands releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 12.5,
+      "reasons": [
+        "New release",
+        "Matched: OpenHands"
+      ],
+      "also": [],
+      "release": {
+        "repo": "OpenHands/OpenHands",
+        "version": "1.50.0"
+      }
+    }
+  ]
+}
