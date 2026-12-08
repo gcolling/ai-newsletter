@@ -1,0 +1,1775 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T16:48:00.007Z",
+  "window": {
+    "from": "2026-12-07T17:06:12.399Z",
+    "to": "2026-12-08T16:47:56.409Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "axwzh8sr4k",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "host": "fig.blue",
+      "summary": "",
+      "publishedAt": "2026-12-07T17:00:54.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 43.9,
+      "reasons": [
+        "656 points · 349 comments on Hacker News",
+        "Matched: vibecoding"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50797510",
+        "points": 656,
+        "comments": 349
+      }
+    },
+    {
+      "id": "ied0nrfzjj",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "host": "openai.com",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "industry",
+      "score": 43,
+      "reasons": [
+        "Official announcement",
+        "Matched: OpenAI, ChatGPT, Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "osby0hqnyn",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T15:39:06.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 41.6,
+      "reasons": [
+        "456 points · 411 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "points": 456,
+        "comments": 411
+      }
+    },
+    {
+      "id": "smd3we6nxa",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "host": "theverge.com",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely…",
+      "publishedAt": "2026-12-08T11:35:34.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 40.7,
+      "reasons": [
+        "Covered by 2 outlets",
+        "Matched: Grok"
+      ],
+      "also": [
+        {
+          "source": "TechCrunch - AI",
+          "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+        }
+      ]
+    },
+    {
+      "id": "msd1q0rl8i",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "host": "techcrunch.com",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "publishedAt": "2026-12-08T15:41:08.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 39.7,
+      "reasons": [
+        "Covered by 2 outlets"
+      ],
+      "also": [
+        {
+          "source": "Techmeme",
+          "title": "Roblox rolls out Build, its mobile AI game creation tool, in the US for age-verified players aged 9+; 1.3M+ players have used it to publish 300K+ games so far",
+          "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us"
+        }
+      ]
+    },
+    {
+      "id": "4bojwan6i6",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "host": "latent.space",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "agents",
+      "score": 37.8,
+      "reasons": [
+        "From a followed writer",
+        "Matched: Agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "mbxkhr8h8f",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "host": "latent.space",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "agents",
+      "score": 37.5,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "j1lyrvqnsd",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "host": "cohere.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T19:49:54.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 37.2,
+      "reasons": [
+        "413 points · 118 comments on Hacker News",
+        "Matched: Open-Weight"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50799662",
+        "points": 413,
+        "comments": 118
+      }
+    },
+    {
+      "id": "1xil1290d0",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "host": "simonwillison.net",
+      "summary": "I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.",
+      "publishedAt": "2026-12-07T23:57:32.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 35.7,
+      "reasons": [
+        "From a followed writer",
+        "Matched: LLM, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "rj26b7hyip",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "host": "simonwillison.net",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.",
+      "publishedAt": "2026-12-07T21:46:56.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "models",
+      "score": 35.2,
+      "reasons": [
+        "From a followed writer",
+        "Matched: speech-to-text, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "9c1ohju398",
+      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "host": "latent.space",
+      "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "publishedAt": "2026-12-08T04:26:52.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 32.9,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "q5dtw1c5yr",
+      "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
+      "url": "https://www.infoq.com/news/2026/12/openai-performance-factory/",
+      "host": "infoq.com",
+      "summary": "OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT. By Craig Risi",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 32.8,
+      "reasons": [
+        "Matched: OpenAI, ChatGPT, Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "2ig3t9pxtv",
+      "title": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+      "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/",
+      "host": "infoq.com",
+      "summary": "AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds.",
+      "publishedAt": "2026-12-08T09:14:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "automation",
+      "score": 32.1,
+      "reasons": [
+        "Matched: MCP, A2A, LLM"
+      ],
+      "also": []
+    },
+    {
+      "id": "kr0r99yol7",
+      "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+      "url": "https://www.infoq.com/news/2026/12/amazon-ergo/",
+      "host": "infoq.com",
+      "summary": "Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four.",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 31.5,
+      "reasons": [
+        "Matched: Open-Weight, Agentic, reasoning model"
+      ],
+      "also": []
+    },
+    {
+      "id": "7ryair02ph",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
+      "host": "latent.space",
+      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "publishedAt": "2026-12-07T22:44:03.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 31.4,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "3hzxcmch94",
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "host": "blog.klabbet.com",
+      "summary": "",
+      "publishedAt": "2026-12-08T11:43:29.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 30.8,
+      "reasons": [
+        "84 points · 132 comments on Hacker News",
+        "Matched: LLM"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50806994",
+        "points": 84,
+        "comments": 132
+      }
+    },
+    {
+      "id": "o3lakmfx1h",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "host": "techcrunch.com",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 29.8,
+      "reasons": [
+        "Matched: AI agent"
+      ],
+      "also": []
+    },
+    {
+      "id": "jh0y64hfgd",
+      "title": "Sources: Amazon is favored over Google and OpenAI to build the UK's largest data center, in Teesside with 1.4GW by 2029, after Anthropic exited exclusive talks",
+      "url": "https://www.itv.com/news/2026-12-07/amazon-expected-to-build-uks-biggest-datacentre-on-old-redcar-steel-site",
+      "host": "itv.com",
+      "summary": "Amazon is the favourite to build the UK's biggest data centre on the 220-acre site of the old Redcar steelworks in Teesside, in a competition against Google and OpenAI.",
+      "publishedAt": "2026-12-08T14:30:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 29.4,
+      "reasons": [
+        "Matched: OpenAI, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "1iw2f6ynza",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "host": "techcrunch.com",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 28.5,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "jf3jxr5j4a",
+      "title": "10 Essential Nodes for Automating the Physical World",
+      "url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
+      "host": "blog.n8n.io",
+      "summary": "Sensors, smart plugs, lights, and screens can all be part of an n8n workflow. Here are the 10 nodes that connect your automations to the physical world, plus three projects to try.",
+      "publishedAt": "2026-12-08T16:30:00.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 27.9,
+      "reasons": [
+        "Matched: n8n"
+      ],
+      "also": []
+    },
+    {
+      "id": "sce80lbrq8",
+      "title": "Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "host": "research.meta.ai",
+      "summary": "Before release, we evaluated Muse Ember 1.1 under our Meta Superintelligence Scaling Framework, the same framework we apply…",
+      "publishedAt": "2026-12-08T16:21:14.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 27.9,
+      "reasons": [
+        "Matched: Superintelligence"
+      ],
+      "also": []
+    },
+    {
+      "id": "av5f217b0m",
+      "title": "What 1.7million builders taught us about automation at work in 2026",
+      "url": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
+      "host": "blog.n8n.io",
+      "summary": "n8n 2026 year in review: AI, agents and community at work",
+      "publishedAt": "2026-12-08T08:24:50.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 27.9,
+      "reasons": [
+        "Matched: n8n"
+      ],
+      "also": []
+    },
+    {
+      "id": "8hwq45us4n",
+      "title": "Meta’s cheapest AI model just got 30% cheaper",
+      "url": "https://thenewstack.io/muse-ember-price-cut/",
+      "host": "thenewstack.io",
+      "summary": "Only a month after launching Muse Ember, Meta on Tuesday released an update to its smallest Muse model that scores",
+      "publishedAt": "2026-12-08T16:11:40.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "2mv3ktzkc5",
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "host": "theverge.com",
+      "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest…",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "cp14t18mjx",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "host": "techcrunch.com",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "6gr7mv40b0",
+      "title": "Sources: Blackstone and Coatue passed on investing in Lambda's pre-IPO round, which the WSJ reported in October they would lead at a $14.5B pre-money valuation",
+      "url": "https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes",
+      "host": "theinformation.com",
+      "summary": "For neoclouds that provide computing capacity to big AI companies, major cloud providers and startups, the last few months have been a tough time to raise money.",
+      "publishedAt": "2026-12-08T15:40:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "cesbie4pxy",
+      "title": "Bringing QuickBooks Financial Platform into Claude",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "host": "claude.com",
+      "summary": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 27.7,
+      "reasons": [
+        "Official announcement",
+        "Matched: Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "ha7yke8z2g",
+      "title": "How to Use Docker Sandboxes with Aider",
+      "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
+      "host": "docker.com",
+      "summary": "Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "source": {
+        "id": "docker-blog",
+        "name": "Docker blog"
+      },
+      "section": "automation",
+      "topic": "tools",
+      "score": 27.3,
+      "reasons": [
+        "Matched: Aider"
+      ],
+      "also": []
+    },
+    {
+      "id": "3fe8g3u3vt",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "host": "theverge.com",
+      "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM…",
+      "publishedAt": "2026-12-08T13:35:49.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.2,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "rzojd9vmz4",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "host": "techcrunch.com",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 27.1,
+      "reasons": [
+        "Matched: DeepSeek, LLM"
+      ],
+      "also": []
+    },
+    {
+      "id": "4vhyjfv5s5",
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "host": "thecityreporter.nyc",
+      "summary": "",
+      "publishedAt": "2026-12-07T18:47:02.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 27,
+      "reasons": [
+        "118 points · 78 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50798847",
+        "points": 118,
+        "comments": 78
+      }
+    },
+    {
+      "id": "grok5ts8vi",
+      "title": "Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "host": "blogs.microsoft.com",
+      "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated…",
+      "publishedAt": "2026-12-08T12:35:55.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 26.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "qw3tis1xnc",
+      "title": "Mobility Global: booming AI data center demand will add an average of $300 to new car costs by 2027; sources: GM has used a $4.5B safety fund to secure chips",
+      "url": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?st=FeZtV7&reflink=desktopwebshare_permalink",
+      "host": "wsj.com",
+      "summary": "Many auto giants still lack deep supply chains for semiconductors following pandemic-related crisis",
+      "publishedAt": "2026-12-08T11:35:52.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 26.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "o3hn5btvuv",
+      "title": "Article Series: Engineering on Shifting Ground: Building Dependable AI Systems",
+      "url": "https://www.infoq.com/articles/engineering-shifting-ground-article-series/",
+      "host": "infoq.com",
+      "summary": "This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records.",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "7ddexaja1l",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "host": "theverge.com",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward…",
+      "publishedAt": "2026-12-07T18:26:12.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 26.3,
+      "reasons": [
+        "Matched: OpenAI, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "9dfpissq7a",
+      "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+      "url": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/",
+      "host": "infoq.com",
+      "summary": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails, enforce distributional guarantees, and emit content-addressed sealed decision manifests for auditable, EU AI Act-ready production workflows.",
+      "publishedAt": "2026-12-08T09:30:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "automation",
+      "score": 26.2,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "fichbu4ue0",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "host": "blog.google",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "source": {
+        "id": "google-gemini",
+        "name": "Google Keyword - Gemini"
+      },
+      "section": "labs",
+      "topic": "research",
+      "score": 26.2,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "peazlyjip9",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "host": "independent.co.uk",
+      "summary": "",
+      "publishedAt": "2026-12-08T15:34:23.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 25.9,
+      "reasons": [
+        "49 points · 35 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50809692",
+        "points": 49,
+        "comments": 35
+      }
+    },
+    {
+      "id": "ivq5noqpoe",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "host": "techcrunch.com",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "publishedAt": "2026-12-08T15:47:40.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 25.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "ad3ln31mja",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "host": "huggingface.co",
+      "summary": "",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 25.7,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "lstbtk6w67",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://huggingface.co/papers/2612.04464",
+      "host": "huggingface.co",
+      "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 25,
+      "reasons": [
+        "80 upvotes on Hugging Face",
+        "Matched: AI Agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 80,
+        "arxivId": "2612.04464"
+      }
+    },
+    {
+      "id": "9l8n6igf09",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "host": "ai-circular-economy.com",
+      "summary": "",
+      "publishedAt": "2026-12-08T00:08:07.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 24.6,
+      "reasons": [
+        "57 points · 83 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50802529",
+        "points": 57,
+        "comments": 83
+      }
+    },
+    {
+      "id": "jnczcfx6gm",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "host": "doubleai.com",
+      "summary": "",
+      "publishedAt": "2026-12-07T08:28:33.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 24.6,
+      "reasons": [
+        "110 points · 39 comments on Hacker News",
+        "Matched: DeepSeek"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50792703",
+        "points": 110,
+        "comments": 39
+      }
+    },
+    {
+      "id": "gji6wb4zg6",
+      "title": "Easy today, costly tomorrow. The risk in how you’re using AI agents.",
+      "url": "https://blog.n8n.io/ai-agents-easy-today-costly-tomorrow/",
+      "host": "blog.n8n.io",
+      "summary": "Repeatable, reliable processes require a different approach.",
+      "publishedAt": "2026-12-07T18:30:23.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 24.4,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "2avazj1uq2",
+      "title": "Skill Sync in n8n",
+      "url": "https://blog.n8n.io/skill-sync-in-n8n/",
+      "host": "blog.n8n.io",
+      "summary": "If your team keeps its agent skills in GitHub, you'll know the routine well. Someone improves a skill, opens a PR, it gets merged… and then someone has to remember to copy it into your AI client. Miss that step and your agents are quietly running last",
+      "publishedAt": "2026-12-07T18:30:00.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 24.4,
+      "reasons": [
+        "Matched: n8n"
+      ],
+      "also": []
+    },
+    {
+      "id": "a2qyigik1p",
+      "title": "Israel-based Lynxight, which uses AI to help pool operators improve swimmer safety and manage their facilities, raised $15M, bringing its total funding to ~$40M",
+      "url": "https://www.calcalistech.com/ctechnews/article/r1x50drgql",
+      "host": "calcalistech.com",
+      "summary": "The Israeli company uses computer vision and artificial intelligence to identify swimmers at risk and alert pool operators in real time.",
+      "publishedAt": "2026-12-08T16:00:54.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 23.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "44amdc3ol5",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "host": "techcrunch.com",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 23.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "j7jdh6xg1h",
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "host": "interconnects.ai",
+      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "publishedAt": "2026-12-07T22:01:39.000Z",
+      "source": {
+        "id": "interconnects",
+        "name": "Interconnects (Nathan Lambert)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 23.2,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "j88ux78pic",
+      "title": "n8n 3.6.0",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
+      "host": "github.com",
+      "summary": "AI Agent Node: Fix chat memory save after human-in-the-loop approval (#45781) (6f6c543)",
+      "publishedAt": "2026-12-08T10:20:07.000Z",
+      "source": {
+        "id": "gh-n8n",
+        "name": "n8n releases"
+      },
+      "section": "releases",
+      "topic": "automation",
+      "score": 22.4,
+      "reasons": [
+        "New release",
+        "Matched: n8n, AI Agent"
+      ],
+      "also": [],
+      "release": {
+        "repo": "n8n-io/n8n",
+        "version": "3.6.0"
+      }
+    },
+    {
+      "id": "sq3h8k0dsx",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "host": "technologyreview.com",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+      "publishedAt": "2026-12-07T18:28:21.000Z",
+      "source": {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 22.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "31qgoerhho",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "host": "arstechnica.com",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "publishedAt": "2026-12-07T17:52:54.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 22.2,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "fqjkhmk1eq",
+      "title": "How to use Docker Sandboxes with Zed and Claude Code",
+      "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+      "host": "docker.com",
+      "summary": "Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.",
+      "publishedAt": "2026-12-07T17:09:52.000Z",
+      "source": {
+        "id": "docker-blog",
+        "name": "Docker blog"
+      },
+      "section": "automation",
+      "topic": "tools",
+      "score": 22,
+      "reasons": [
+        "Matched: Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "mggvpgnayl",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "host": "blogs.nvidia.com",
+      "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following…",
+      "publishedAt": "2026-12-08T16:12:03.000Z",
+      "source": {
+        "id": "nvidia-blog",
+        "name": "NVIDIA Blog"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 21.8,
+      "reasons": [
+        "Official announcement",
+        "Matched: Perplexity"
+      ],
+      "also": []
+    },
+    {
+      "id": "424m3u2dmi",
+      "title": "Epana, which uses AI and proprietary data to search for \"durable remissions\" for autoimmune and inflammatory conditions, raised a $118M Series A",
+      "url": "https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4",
+      "host": "wsj.com",
+      "summary": "With its Series A, Epana hopes to find treatments for a range of autoimmune diseases in a way that leaves healthy immune cells alone",
+      "publishedAt": "2026-12-08T15:15:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 21.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "mh7ftb9172",
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "host": "the-decoder.com",
+      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether simple code can do the job.",
+      "publishedAt": "2026-12-08T13:11:17.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 21.1,
+      "reasons": [
+        "Matched: Anthropic, AI agent"
+      ],
+      "also": []
+    },
+    {
+      "id": "t7dquunpqs",
+      "title": "Claude Code 2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "host": "github.com",
+      "summary": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
+      "publishedAt": "2026-12-07T21:23:46.000Z",
+      "source": {
+        "id": "gh-claude-code",
+        "name": "Claude Code releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 21.1,
+      "reasons": [
+        "New release",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anthropics/claude-code",
+        "version": "2.1.339"
+      }
+    },
+    {
+      "id": "fa25byz4kv",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "host": "arstechnica.com",
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "publishedAt": "2026-12-07T19:02:43.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 20.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "rzznyso8s1",
+      "title": "Hatchet is now a durable execution engine for Pydantic AI",
+      "url": "https://pydantic.dev/articles/hatchet-pydantic-ai",
+      "host": "pydantic.dev",
+      "summary": "Pydantic AI 2.78 ships HatchetDurability. Model requests and tool calls run as Hatchet child tasks recorded in an event log, so an agent run that loses its worker picks up where it stopped instead of starting over.",
+      "publishedAt": "2026-12-08T09:00:00.000Z",
+      "source": {
+        "id": "pydantic-blog",
+        "name": "Pydantic blog"
+      },
+      "section": "automation",
+      "topic": "tools",
+      "score": 20,
+      "reasons": [
+        "Matched: durable execution, Pydantic AI"
+      ],
+      "also": []
+    },
+    {
+      "id": "sd52x35wdq",
+      "title": "Pour one out for the jobless AI agents",
+      "url": "https://www.404media.co/pour-one-out-for-the-jobless-ai-agents/",
+      "host": "404media.co",
+      "summary": "The AI agents who can't get paid; an infamous forum for classified secrets shuts down; and RIP to a legend.",
+      "publishedAt": "2026-12-08T15:08:50.000Z",
+      "source": {
+        "id": "404media",
+        "name": "404 Media"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 19.6,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "ik5r3oi5v2",
+      "title": "Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money",
+      "url": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+      "host": "404media.co",
+      "summary": "Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.",
+      "publishedAt": "2026-12-08T14:06:38.000Z",
+      "source": {
+        "id": "404media",
+        "name": "404 Media"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 19.3,
+      "reasons": [
+        "Matched: AI Agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "baiugqiom7",
+      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+      "host": "the-decoder.com",
+      "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financial ties to the industry.",
+      "publishedAt": "2026-12-08T12:59:58.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 19,
+      "reasons": [
+        "Matched: ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "ce0u7gtp3w",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "url": "https://huggingface.co/papers/2612.07890",
+      "host": "huggingface.co",
+      "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 18.9,
+      "reasons": [
+        "41 upvotes on Hugging Face",
+        "Matched: Agentic"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 41,
+        "arxivId": "2612.07890"
+      }
+    },
+    {
+      "id": "fo5fmmq1xu",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "host": "huggingface.co",
+      "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 18.8,
+      "reasons": [
+        "57 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 57,
+        "arxivId": "2612.07395"
+      }
+    },
+    {
+      "id": "j9biqx9zei",
+      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+      "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+      "host": "theregister.com",
+      "summary": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
+      "publishedAt": "2026-12-08T16:46:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 18,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "bu9rzn97zj",
+      "title": "Fix failing API contract tests in CI with Claude Code",
+      "url": "https://blog.postman.com/fix-failing-api-contract-tests-in-ci-with-claude-code/",
+      "host": "blog.postman.com",
+      "summary": "Run a Postman Collection in CI and let Claude Code auto-fix repair failures on the PR. See three real runs and the guardrails to put in place.",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "source": {
+        "id": "postman-blog",
+        "name": "Postman blog"
+      },
+      "section": "automation",
+      "topic": "tools",
+      "score": 17.8,
+      "reasons": [
+        "Matched: Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "k7vkft6erl",
+      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+      "host": "theregister.com",
+      "summary": "Academic researchers say the prevalence of benchmark gag clauses has surged",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 17.8,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "o0s7xx5q02",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "host": "blogs.nvidia.com",
+      "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta…",
+      "publishedAt": "2026-12-07T22:09:17.000Z",
+      "source": {
+        "id": "nvidia-blog",
+        "name": "NVIDIA Blog"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 17.3,
+      "reasons": [
+        "Official announcement",
+        "Matched: machine learning"
+      ],
+      "also": []
+    },
+    {
+      "id": "jfwvke39tu",
+      "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
+      "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+      "host": "404media.co",
+      "summary": "The more people interact with AI, the more they dislike it and fear for the future.",
+      "publishedAt": "2026-12-08T13:31:38.000Z",
+      "source": {
+        "id": "404media",
+        "name": "404 Media"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.2,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "hosmvhnybc",
+      "title": "Alpine Linux lets AI-assisted code climb aboard",
+      "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100",
+      "host": "theregister.com",
+      "summary": "New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
+      "publishedAt": "2026-12-08T12:29:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 16.9,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "jt10qwlz92",
+      "title": "AI systems raise more money and collect more signatures than seasoned pros",
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+      "host": "the-decoder.com",
+      "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge came down to speed.",
+      "publishedAt": "2026-12-08T12:07:50.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 16.8,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "l9z7c7jhqd",
+      "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+      "host": "the-decoder.com",
+      "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took sharp aim at Germany's energy policy and warned that the US AI bubble could be headed for a burst.",
+      "publishedAt": "2026-12-08T12:00:06.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 16.8,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "6s46wzu6yj",
+      "title": "OpenAI Agents SDK (Python) 1.0.0-alpha.5",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "host": "github.com",
+      "summary": "Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env=\"all\" on Sandbox when you create or restore a session. The default, \"core\", still limits which variables commands inherit.",
+      "publishedAt": "2026-12-07T19:05:24.000Z",
+      "source": {
+        "id": "gh-openai-agents-python",
+        "name": "OpenAI Agents SDK (Python) releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 16.5,
+      "reasons": [
+        "New release",
+        "Matched: OpenAI, Agents SDK"
+      ],
+      "also": [],
+      "release": {
+        "repo": "openai/openai-agents-python",
+        "version": "1.0.0-alpha.5"
+      }
+    },
+    {
+      "id": "4beh0r8dus",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "url": "https://huggingface.co/papers/2612.07628",
+      "host": "huggingface.co",
+      "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 16.1,
+      "reasons": [
+        "35 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 35,
+        "arxivId": "2612.07628"
+      }
+    },
+    {
+      "id": "b6q24zc20a",
+      "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+      "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+      "host": "the-decoder.com",
+      "summary": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder.",
+      "publishedAt": "2026-12-08T08:52:05.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 16,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "6uv787zdag",
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "host": "theregister.com",
+      "summary": "When asked to write legalese, Anthropic's models are more likely to treat a spec as a mere starting point",
+      "publishedAt": "2026-12-07T23:52:05.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 15.7,
+      "reasons": [
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "gx7b2ulibr",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://huggingface.co/papers/2611.35062",
+      "host": "huggingface.co",
+      "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time.",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 15.6,
+      "reasons": [
+        "31 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 31,
+        "arxivId": "2611.35062"
+      }
+    },
+    {
+      "id": "ewjjze0dcp",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "host": "blogs.nvidia.com",
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But…",
+      "publishedAt": "2026-12-07T23:05:46.000Z",
+      "source": {
+        "id": "nvidia-blog",
+        "name": "NVIDIA Blog"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 15.5,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "jild53ah3b",
+      "title": "AI giants try to solve problem of too many agent standards by creating yet another standards group",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144",
+      "host": "theregister.com",
+      "summary": "Another competing standard? More like the IEEE of agentic AI",
+      "publishedAt": "2026-12-07T21:47:42.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 15.2,
+      "reasons": [
+        "Matched: agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "o2jc5y3i64",
+      "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+      "host": "theregister.com",
+      "summary": "Plus a new LLM touting Gemma 4-like performance",
+      "publishedAt": "2026-12-07T20:36:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 14.9,
+      "reasons": [
+        "Matched: LLM, Gemma"
+      ],
+      "also": []
+    },
+    {
+      "id": "ey2flfmadl",
+      "title": "MCP TypeScript SDK 2.5.0",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0",
+      "host": "github.com",
+      "summary": "Package Version",
+      "publishedAt": "2026-12-08T15:44:59.000Z",
+      "source": {
+        "id": "gh-mcp-typescript-sdk",
+        "name": "MCP TypeScript SDK releases"
+      },
+      "section": "releases",
+      "topic": "automation",
+      "score": 13.7,
+      "reasons": [
+        "New release",
+        "Matched: MCP"
+      ],
+      "also": [],
+      "release": {
+        "repo": "modelcontextprotocol/typescript-sdk",
+        "version": "2.5.0"
+      }
+    },
+    {
+      "id": "3qg54gflm3",
+      "title": "OpenHands 1.51.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0",
+      "host": "github.com",
+      "summary": "feat(projects): turn a conversation into a project",
+      "publishedAt": "2026-12-08T14:55:37.000Z",
+      "source": {
+        "id": "gh-openhands",
+        "name": "OpenHands releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 13.5,
+      "reasons": [
+        "New release",
+        "Matched: OpenHands"
+      ],
+      "also": [],
+      "release": {
+        "repo": "OpenHands/OpenHands",
+        "version": "1.51.0"
+      }
+    },
+    {
+      "id": "rthm7diuv8",
+      "title": "opencode cli-rs-v0.1.0-preview.2",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+      "host": "github.com",
+      "summary": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download.",
+      "publishedAt": "2026-12-08T14:17:09.000Z",
+      "source": {
+        "id": "gh-opencode",
+        "name": "opencode releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 13.4,
+      "reasons": [
+        "New release",
+        "Matched: opencode"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anomalyco/opencode",
+        "version": "cli-rs-v0.1.0-preview.2"
+      }
+    },
+    {
+      "id": "i8nxb2t39t",
+      "title": "AWS Finds 800+ Bugs Other AI Models Missed, New Vibium, Cypress and More TGNS201",
+      "url": "https://testguild.com/podcast/n201-dec07/",
+      "host": "testguild.com",
+      "summary": "About This Episode: AWS says its new tool found more than 800 bugs that even advanced AI models missed. What…",
+      "publishedAt": "2026-12-07T21:15:36.000Z",
+      "source": {
+        "id": "testguild",
+        "name": "TestGuild"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 13.1,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "6zwhqzt2t5",
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "host": "the-decoder.com",
+      "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though.",
+      "publishedAt": "2026-12-07T20:39:38.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 12.9,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "b93mhhgihj",
+      "title": "LangSmith: Sandbox callback keys move to their own JWKS",
+      "url": "https://docs.langchain.com/langsmith/changelog#november-30-december-7-2026",
+      "host": "docs.langchain.com",
+      "summary": "Sandbox callback keys move to their own JWKS: LangSmith now publishes the keys that sign sandbox proxy callbacks, the X-LangSmith-Signature-JWT header, at /api/v2/sandboxes/jwks.json on your API host, apart from the keys that sign LangSmith logins and user tokens.",
+      "publishedAt": "2026-12-07T19:01:43.000Z",
+      "source": {
+        "id": "langsmith-changelog",
+        "name": "LangSmith changelog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 10.5,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "35iv56pdwk",
+      "title": "DoorDash data haul tops 273M email addresses",
+      "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+      "host": "theregister.com",
+      "summary": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
+      "publishedAt": "2026-12-07T17:42:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 10.2,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    }
+  ]
+}
