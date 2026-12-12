@@ -1,0 +1,953 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T20:48:07.880Z",
+  "window": {
+    "from": "2026-12-11T22:01:06.624Z",
+    "to": "2026-12-12T20:48:03.485Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "bwb0kiii3f",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "host": "simonwillison.net",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "models",
+      "score": 50.1,
+      "reasons": [
+        "Covered by 2 outlets",
+        "From a followed writer",
+        "Matched: GPT-6, OpenAI, Gemini"
+      ],
+      "also": [
+        {
+          "source": "GitHub Changelog - Copilot",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+        }
+      ]
+    },
+    {
+      "id": "a7a3ljfn10",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "host": "danshapiro.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "research",
+      "score": 43.2,
+      "reasons": [
+        "621 points · 181 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50863065",
+        "points": 621,
+        "comments": 181
+      }
+    },
+    {
+      "id": "l3rpseqxg5",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "host": "latent.space",
+      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "publishedAt": "2026-12-12T04:30:34.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "models",
+      "score": 37.7,
+      "reasons": [
+        "From a followed writer",
+        "Matched: GPT-6, OpenAI, Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "dvm7e8jhlt",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T15:57:15.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 35.6,
+      "reasons": [
+        "343 points · 139 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50854831",
+        "points": 343,
+        "comments": 139
+      }
+    },
+    {
+      "id": "9qfeoza4p7",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "host": "latent.space",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "publishedAt": "2026-12-12T01:57:00.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "models",
+      "score": 33,
+      "reasons": [
+        "From a followed writer",
+        "Matched: Open Weights"
+      ],
+      "also": []
+    },
+    {
+      "id": "rs24vtupvc",
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "host": "blog.github.com",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.",
+      "publishedAt": "2026-12-12T20:14:56.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 31.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: Copilot"
+      ],
+      "also": []
+    },
+    {
+      "id": "e0kb0ch7jq",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "host": "techcrunch.com",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 31.3,
+      "reasons": [
+        "Matched: OpenAI, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "61sxgnnx57",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "host": "arxiv.org",
+      "summary": "",
+      "publishedAt": "2026-12-11T17:12:56.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "research",
+      "score": 31.3,
+      "reasons": [
+        "222 points · 42 comments on Hacker News",
+        "Matched: LLM, fine-tuning"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50855968",
+        "points": 222,
+        "comments": 42
+      }
+    },
+    {
+      "id": "248wnxoka5",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "host": "theverge.com",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout…",
+      "publishedAt": "2026-12-12T19:13:02.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 29.6,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "m7zk6iwlsp",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "host": "theverge.com",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television…",
+      "publishedAt": "2026-12-12T17:24:57.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 29.1,
+      "reasons": [
+        "Matched: OpenAI, ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "s0jw9xln2c",
+      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
+      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+      "host": "reuters.com",
+      "summary": "Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18, but uncertainty about the ages…",
+      "publishedAt": "2026-12-12T19:00:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 27.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "ruinuuxve8",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "host": "techcrunch.com",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.1,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "4z3futoz2b",
+      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work",
+      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share",
+      "host": "nytimes.com",
+      "summary": "As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
+      "publishedAt": "2026-12-12T17:05:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 27,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "a4w23cyooe",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "host": "eraofai.org",
+      "summary": "",
+      "publishedAt": "2026-12-12T01:34:36.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 26.6,
+      "reasons": [
+        "95 points · 38 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50861666",
+        "points": 95,
+        "comments": 38
+      }
+    },
+    {
+      "id": "tibsw0zzpw",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "host": "blog.github.com",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co…",
+      "publishedAt": "2026-12-12T00:11:13.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 26.6,
+      "reasons": [
+        "Official announcement",
+        "Matched: Copilot"
+      ],
+      "also": []
+    },
+    {
+      "id": "ci6tzzz6m1",
+      "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock",
+      "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+      "host": "calcalistech.com",
+      "summary": "Gen Labs had raised $34 million from investors including a16z crypto before being acquired. Its three founders will join Chainalysis's…",
+      "publishedAt": "2026-12-12T07:15:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.4,
+      "reasons": [
+        "Matched: AI agent"
+      ],
+      "also": []
+    },
+    {
+      "id": "b6s7hhegwu",
+      "title": "Everything that hasn't changed",
+      "url": "https://lethain.com/everything-that-hasnt-changed/",
+      "host": "lethain.com",
+      "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give me strong LLM vibes, but honestly it’s unclear that the conversation quality has shifted much. I’m also, personally, having more fun working in software than I’ve had for many years, so I agree with the sensation that everything has changed.",
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "source": {
+        "id": "lethain",
+        "name": "Irrational Exuberance (Will Larson)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 25.9,
+      "reasons": [
+        "From a followed writer",
+        "Matched: LLM"
+      ],
+      "also": []
+    },
+    {
+      "id": "m1k0j3s2hk",
+      "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more",
+      "url": "https://www.nature.com/articles/d41586-026-04061-4",
+      "host": "nature.com",
+      "summary": "- Nisha Gaind",
+      "publishedAt": "2026-12-12T12:50:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 25.9,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "dhf107z7xe",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "host": "magazine.sebastianraschka.com",
+      "summary": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+      "publishedAt": "2026-12-12T12:21:28.000Z",
+      "source": {
+        "id": "ahead-of-ai",
+        "name": "Ahead of AI (Sebastian Raschka)"
+      },
+      "section": "essays",
+      "topic": "research",
+      "score": 25.8,
+      "reasons": [
+        "From a followed writer",
+        "Matched: LLMs"
+      ],
+      "also": []
+    },
+    {
+      "id": "3m8otooe5w",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "host": "the-express.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T18:43:23.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 25.7,
+      "reasons": [
+        "50 points · 35 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50868206",
+        "points": 50,
+        "comments": 35
+      }
+    },
+    {
+      "id": "mzoe3xklc5",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "host": "theverge.com",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet…",
+      "publishedAt": "2026-12-12T12:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "eft3iz0s3k",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "host": "huggingface.co",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 24.7,
+      "reasons": [
+        "128 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 128,
+        "arxivId": "2612.17181"
+      }
+    },
+    {
+      "id": "dczgjrx1y9",
+      "title": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue",
+      "url": "http://www.economist.com/business/2026/12/10/china-may-have-found-a-new-way-to-steal-american-ai",
+      "host": "economist.com",
+      "summary": "The race to develop artificial intelligence is, in part, one giant test-taking operation.",
+      "publishedAt": "2026-12-12T06:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 24.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "46qxkfk1mt",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "url": "https://huggingface.co/papers/2612.17246",
+      "host": "huggingface.co",
+      "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 23.5,
+      "reasons": [
+        "86 upvotes on Hugging Face",
+        "Matched: Foundation Models"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 86,
+        "arxivId": "2612.17246"
+      }
+    },
+    {
+      "id": "obbwhrrll8",
+      "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
+      "host": "axios.com",
+      "summary": "Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logistics platform…",
+      "publishedAt": "2026-12-12T17:56:08.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 23.2,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "f0dt3shc33",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "host": "the-decoder.com",
+      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe.",
+      "publishedAt": "2026-12-12T17:18:55.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 23.1,
+      "reasons": [
+        "Matched: frontier models, Anthropic, Deepmind"
+      ],
+      "also": []
+    },
+    {
+      "id": "5jiwmm5iv8",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://huggingface.co/papers/2612.15631",
+      "host": "huggingface.co",
+      "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 22.7,
+      "reasons": [
+        "56 upvotes on Hugging Face",
+        "Matched: Qwen, Multimodal models"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 56,
+        "arxivId": "2612.15631"
+      }
+    },
+    {
+      "id": "emwzlejf1x",
+      "title": "Counterpoint: Huawei's HiSilicon doubled its global smartphone chipset share YoY to 6% in Q3, driven by flagship models like the Kirin 9050 Pro-powered Mate 90",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip",
+      "host": "scmp.com",
+      "summary": "Huawei Technologies' chip design arm, HiSilicon, doubled its global smartphone chipset market share in the third quarter…",
+      "publishedAt": "2026-12-12T06:50:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 22.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "3c0umk7ovy",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "host": "theverge.com",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including…",
+      "publishedAt": "2026-12-11T23:13:05.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 22.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "e5acn0hri8",
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "url": "https://huggingface.co/papers/2612.14777",
+      "host": "huggingface.co",
+      "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 22.1,
+      "reasons": [
+        "93 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 93,
+        "arxivId": "2612.14777"
+      }
+    },
+    {
+      "id": "7x3qtoxn1w",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "host": "theguardian.com",
+      "summary": "",
+      "publishedAt": "2026-12-11T22:36:40.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 21.9,
+      "reasons": [
+        "66 points · 39 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50860283",
+        "points": 66,
+        "comments": 39
+      }
+    },
+    {
+      "id": "tidenn26ze",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "host": "the-decoder.com",
+      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity.",
+      "publishedAt": "2026-12-12T11:58:53.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 21.7,
+      "reasons": [
+        "Matched: AI agents, GPT-6, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "147gzmovrd",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks.",
+      "publishedAt": "2026-12-12T18:41:18.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 21.4,
+      "reasons": [
+        "Matched: OpenAI, Codex, GPT-6"
+      ],
+      "also": []
+    },
+    {
+      "id": "kz9i4nkngb",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "host": "blog.peng.ly",
+      "summary": "",
+      "publishedAt": "2026-12-12T07:46:04.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 21.4,
+      "reasons": [
+        "29 points · 46 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50863489",
+        "points": 29,
+        "comments": 46
+      }
+    },
+    {
+      "id": "revqw8fmd8",
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T10:19:00.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "research",
+      "score": 21.1,
+      "reasons": [
+        "33 points · 20 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50864361",
+        "points": 33,
+        "comments": 20
+      }
+    },
+    {
+      "id": "t464ohrqnh",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "host": "techcrunch.com",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 20.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "jkmd89j63q",
+      "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments",
+      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
+      "host": "axios.com",
+      "summary": "Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.",
+      "publishedAt": "2026-12-12T14:55:47.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 20.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "46o57o3w00",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "host": "the-decoder.com",
+      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller.",
+      "publishedAt": "2026-12-12T12:41:15.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 19.9,
+      "reasons": [
+        "Matched: Gemini, GPT-6"
+      ],
+      "also": []
+    },
+    {
+      "id": "t2vijulspx",
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters.",
+      "publishedAt": "2026-12-12T12:20:45.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 19.8,
+      "reasons": [
+        "Matched: OpenAI, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "pnwdi9w876",
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind.",
+      "publishedAt": "2026-12-12T11:01:38.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 19.4,
+      "reasons": [
+        "Matched: OpenAI, GPT-6, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "4l9zu3tury",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "url": "https://huggingface.co/papers/2612.17172",
+      "host": "huggingface.co",
+      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 18.2,
+      "reasons": [
+        "52 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 52,
+        "arxivId": "2612.17172"
+      }
+    },
+    {
+      "id": "kuct73wvvw",
+      "title": "Codex CLI 0.177.3",
+      "url": "https://developers.openai.com/codex/changelog/#github-release-478976751",
+      "host": "developers.openai.com",
+      "summary": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "source": {
+        "id": "openai-codex-changelog",
+        "name": "OpenAI Codex changelog"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 18,
+      "reasons": [
+        "New release",
+        "Matched: Codex, GPT-6"
+      ],
+      "also": [],
+      "release": {
+        "repo": "openai/codex",
+        "version": "0.177.3"
+      }
+    },
+    {
+      "id": "rswn7jt4u0",
+      "title": "OpenHands 1.54.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0",
+      "host": "github.com",
+      "summary": "feat(projects): keep Projects' own profiles out of normal conversations' pickers",
+      "publishedAt": "2026-12-12T19:52:00.000Z",
+      "source": {
+        "id": "gh-openhands",
+        "name": "OpenHands releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 13.8,
+      "reasons": [
+        "New release",
+        "Matched: OpenHands"
+      ],
+      "also": [],
+      "release": {
+        "repo": "OpenHands/OpenHands",
+        "version": "1.54.0"
+      }
+    },
+    {
+      "id": "ah6byuzebp",
+      "title": "opencode process-daemon-v0.6.1",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
+      "host": "github.com",
+      "summary": "opencode-pty 0.6.1 (protocol 9) from packages/process-daemon, published to npm as @opencode/pty@0.6.1.",
+      "publishedAt": "2026-12-11T22:48:24.000Z",
+      "source": {
+        "id": "gh-opencode",
+        "name": "opencode releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 8.2,
+      "reasons": [
+        "New release",
+        "Matched: opencode"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anomalyco/opencode",
+        "version": "process-daemon-v0.6.1"
+      }
+    }
+  ]
+}
