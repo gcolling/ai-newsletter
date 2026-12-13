@@ -1,0 +1,615 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T19:58:50.341Z",
+  "window": {
+    "from": "2026-12-12T20:48:03.485Z",
+    "to": "2026-12-13T19:58:47.292Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "rhoz3j6ln2",
+      "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "host": "bleepingcomputer.com",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games…",
+      "publishedAt": "2026-12-13T15:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 33,
+      "reasons": [
+        "27 points · 5 comments on Hacker News",
+        "Matched: AI agents"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50868301",
+        "points": 27,
+        "comments": 5
+      }
+    },
+    {
+      "id": "fd8cjbp7r1",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "host": "wsj.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T21:00:02.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "industry",
+      "score": 32.3,
+      "reasons": [
+        "202 points · 163 comments on Hacker News",
+        "Matched: OpenAI"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50869544",
+        "points": 202,
+        "comments": 163
+      }
+    },
+    {
+      "id": "2lyjbwlr37",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "host": "techcrunch.com",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 31.9,
+      "reasons": [
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "i552owdmc0",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T14:26:20.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 31.1,
+      "reasons": [
+        "163 points · 30 comments on Hacker News",
+        "Matched: Open-Weight"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50876782",
+        "points": 163,
+        "comments": 30
+      }
+    },
+    {
+      "id": "p8exyzcrt0",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "host": "sid.ai",
+      "summary": "",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 28.7,
+      "reasons": [
+        "65 points · 68 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50879862",
+        "points": 65,
+        "comments": 68
+      }
+    },
+    {
+      "id": "dt483x8yfe",
+      "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "host": "bloomberg.com",
+      "summary": "Through market selloffs, scandals and voter backlash toward data centers, Donald Trump's faith in AI hasn't wavered.",
+      "publishedAt": "2026-12-13T18:56:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 27.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "esjmnv6scm",
+      "title": "Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules",
+      "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06",
+      "host": "ft.com",
+      "summary": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
+      "publishedAt": "2026-12-13T17:30:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 27.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "s2r6fhnfrx",
+      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100%",
+      "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+      "host": "ft.com",
+      "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+      "publishedAt": "2026-12-13T09:35:05.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "heqhynwo2j",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "host": "air.security",
+      "summary": "",
+      "publishedAt": "2026-12-13T18:47:49.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "agents",
+      "score": 27.2,
+      "reasons": [
+        "49 points · 22 comments on Hacker News",
+        "Matched: AI Agents"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50879674",
+        "points": 49,
+        "comments": 22
+      }
+    },
+    {
+      "id": "504skyk1fw",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T21:35:37.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 27.2,
+      "reasons": [
+        "121 points · 87 comments on Hacker News",
+        "Matched: OpenAI"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50869920",
+        "points": 121,
+        "comments": 87
+      }
+    },
+    {
+      "id": "peimh6xfvc",
+      "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
+      "host": "bloomberg.com",
+      "summary": "Also: The company is working on a multitasking rethink for iOS 28.…",
+      "publishedAt": "2026-12-13T16:20:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "3ud5urcckq",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "host": "techcrunch.com",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "30e5ad8e4c",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "host": "techcrunch.com",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 26.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "kc3p6z5icz",
+      "title": "Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA&reflink=desktopwebshare_permalink",
+      "host": "wsj.com",
+      "summary": "A notoriously difficult class at Harvard has never been more popular. Now its students are left confronting the ‘mathocalypse.’",
+      "publishedAt": "2026-12-13T11:35:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "ov6lg08toi",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T14:22:07.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 24.7,
+      "reasons": [
+        "36 points · 60 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50876719",
+        "points": 36,
+        "comments": 60
+      }
+    },
+    {
+      "id": "21kw4zyf8u",
+      "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running",
+      "url": "https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science",
+      "host": "knowablemagazine.org",
+      "summary": "Fully automated setups would conduct experiments from A to Z",
+      "publishedAt": "2026-12-13T07:00:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "automation",
+      "score": 24.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "m3rpse5gc4",
+      "title": "Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners",
+      "url": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?st=JMuUvw&reflink=desktopwebshare_permalink",
+      "host": "wsj.com",
+      "summary": "Big fund managers are helping defend bitcoin from the AI threat, but the firms' priorities might not always align with crypto developers",
+      "publishedAt": "2026-12-13T06:30:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 24.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "c63rskrc6i",
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-12-13T09:30:38.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 23.6,
+      "reasons": [
+        "38 points · 60 comments on Hacker News",
+        "Matched: open weight"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50874344",
+        "points": 38,
+        "comments": 60
+      }
+    },
+    {
+      "id": "rh7bs2du8w",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "host": "claude.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T21:12:15.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 23.4,
+      "reasons": [
+        "68 points · 72 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50869666",
+        "points": 68,
+        "comments": 72
+      }
+    },
+    {
+      "id": "e3vou7q8e2",
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "host": "the-decoder.com",
+      "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives.",
+      "publishedAt": "2026-12-13T14:35:39.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 22.6,
+      "reasons": [
+        "Matched: GPT-6, OpenAI, Computer Use"
+      ],
+      "also": []
+    },
+    {
+      "id": "7ae8vcboxn",
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "host": "the-decoder.com",
+      "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves.",
+      "publishedAt": "2026-12-13T19:15:52.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 21.8,
+      "reasons": [
+        "Matched: Anthropic, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "3n6v706frt",
+      "title": "Software bugs are socially constructed",
+      "url": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+      "host": "seangoedecke.com",
+      "summary": "They’re not “real” in the sense that speed and memory usage are. The speed of a software program is a brute fact about that program, totally independent1 from any human judgement. But whether a software program has bugs is not a fact about the program, but a fact about the relationship between the program and the humans who use and maintain it.",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "source": {
+        "id": "sean-goedecke",
+        "name": "Sean Goedecke"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 20.8,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "9q8y9bcip1",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "host": "techcrunch.com",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 20,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "mqk2mcyvoi",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "host": "the-decoder.com",
+      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub.",
+      "publishedAt": "2026-12-13T15:08:42.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 18.7,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "cbitv4h9xo",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests.",
+      "publishedAt": "2026-12-13T11:22:52.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 17.8,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "f9cssjkm2q",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "host": "the-decoder.com",
+      "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team.",
+      "publishedAt": "2026-12-13T10:41:16.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 17.6,
+      "reasons": [
+        "Matched: AI agent"
+      ],
+      "also": []
+    },
+    {
+      "id": "qiw4vr0qdj",
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "host": "the-decoder.com",
+      "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms.",
+      "publishedAt": "2026-12-13T13:22:12.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 16.3,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "1387ahnbqy",
+      "title": "Codex CLI 0.177.4",
+      "url": "https://developers.openai.com/codex/changelog/#github-release-479869332",
+      "host": "developers.openai.com",
+      "summary": "",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "source": {
+        "id": "openai-codex-changelog",
+        "name": "OpenAI Codex changelog"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 14,
+      "reasons": [
+        "New release",
+        "Matched: Codex"
+      ],
+      "also": [],
+      "release": {
+        "repo": "openai-codex-changelog",
+        "version": "0.177.4"
+      }
+    }
+  ]
+}
