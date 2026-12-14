@@ -1,0 +1,1630 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T22:46:52.646Z",
+  "window": {
+    "from": "2026-12-13T19:58:47.292Z",
+    "to": "2026-12-14T22:46:49.193Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "4bupwqvo2b",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "host": "openai.com",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 77.4,
+      "reasons": [
+        "788 points · 758 comments on Hacker News",
+        "Official announcement",
+        "Matched: ChatGPT"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50895017",
+        "points": 788,
+        "comments": 758
+      }
+    },
+    {
+      "id": "5iv3yaijsp",
+      "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+      "host": "the-decoder.com",
+      "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases.",
+      "publishedAt": "2026-12-14T16:07:19.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 59.4,
+      "reasons": [
+        "1,732 points · 751 comments on Hacker News",
+        "Matched: DeepSeek"
+      ],
+      "also": [
+        {
+          "source": "api-docs.deepseek.com",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        },
+        {
+          "source": "openrouter.ai",
+          "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+        }
+      ],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50889013",
+        "points": 1732,
+        "comments": 751
+      }
+    },
+    {
+      "id": "kmbkyauwm2",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T14:50:12.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 47.8,
+      "reasons": [
+        "480 points · 607 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50890747",
+        "points": 480,
+        "comments": 607
+      }
+    },
+    {
+      "id": "jvc0y9z6vi",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "host": "kidscreen.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T01:37:28.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 47.1,
+      "reasons": [
+        "563 points · 783 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50883914",
+        "points": 563,
+        "comments": 783
+      }
+    },
+    {
+      "id": "jotr63q4x6",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "host": "theverge.com",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps…",
+      "publishedAt": "2026-12-14T19:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 43.2,
+      "reasons": [
+        "Covered by 2 outlets",
+        "Matched: OpenAI, ChatGPT, GPT-6"
+      ],
+      "also": [
+        {
+          "source": "Techmeme",
+          "title": "OpenAI launches Skydive, a ChatGPT computer use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS",
+          "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing"
+        }
+      ]
+    },
+    {
+      "id": "cj4jl2kpsh",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "host": "openai.com",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 42.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "afzb684ne6",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "host": "openai.com",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 41.4,
+      "reasons": [
+        "Official announcement",
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "e2uoo0vqy2",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "host": "gemini.google",
+      "summary": "",
+      "publishedAt": "2026-12-14T17:12:31.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "agents",
+      "score": 40.9,
+      "reasons": [
+        "332 points · 177 comments on Hacker News",
+        "Matched: Gemini"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50893169",
+        "points": 332,
+        "comments": 177
+      }
+    },
+    {
+      "id": "a3xvqsy799",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "host": "theverge.com",
+      "summary": "two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson…",
+      "publishedAt": "2026-12-14T18:16:12.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 40.4,
+      "reasons": [
+        "Covered by 2 outlets",
+        "23 points · 2 comments on Hacker News"
+      ],
+      "also": [
+        {
+          "source": "TechCrunch - AI",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+        }
+      ],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50895179",
+        "points": 23,
+        "comments": 2
+      }
+    },
+    {
+      "id": "c2t7ofida9",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "host": "theverge.com",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS…",
+      "publishedAt": "2026-12-14T18:32:19.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 39.1,
+      "reasons": [
+        "Covered by 2 outlets"
+      ],
+      "also": [
+        {
+          "source": "Techmeme",
+          "title": "Apple releases iOS 27.3, featuring a redesigned Health app, expanded Siri AI capabilities, face unlock for iPhone Duo, Adaptive Dark Mode for Safari, and more",
+          "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/"
+        }
+      ]
+    },
+    {
+      "id": "ffjnyq91gz",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "host": "theverge.com",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at…",
+      "publishedAt": "2026-12-14T15:27:04.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 38.4,
+      "reasons": [
+        "Covered by 2 outlets"
+      ],
+      "also": [
+        {
+          "source": "404 Media",
+          "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+          "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+        }
+      ]
+    },
+    {
+      "id": "i9tc6fxboh",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "host": "openai.com",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 36.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "rvdedpaar4",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "host": "simonwillison.net",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "models",
+      "score": 34.5,
+      "reasons": [
+        "From a followed writer",
+        "Matched: GPT-6, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "lfs4sqgmwo",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "host": "blog.google",
+      "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "source": {
+        "id": "google-gemini",
+        "name": "Google Keyword - Gemini"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 32.7,
+      "reasons": [
+        "Official announcement",
+        "Matched: Gemini, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "m9yq9e2l3k",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "host": "theverge.com",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and…",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 32.7,
+      "reasons": [
+        "Matched: Gemini, agentic, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "7cwil2hznq",
+      "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+      "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+      "host": "thenewstack.io",
+      "summary": "Who should decide how an AI agent tackles a task: the people who built the harness, or the model itself?",
+      "publishedAt": "2026-12-14T16:02:30.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "tools",
+      "score": 32.5,
+      "reasons": [
+        "Matched: Claude, Codex, AI agent"
+      ],
+      "also": []
+    },
+    {
+      "id": "ew51pe5252",
+      "title": "OpenAI says Skydive uses a live video feed to inform its actions and is built on top of GPT-6.1 Terra",
+      "url": "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai",
+      "host": "thedeepview.com",
+      "summary": "OpenAI just gave computer use some rocket fuel.",
+      "publishedAt": "2026-12-14T19:15:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 31.2,
+      "reasons": [
+        "Matched: OpenAI, GPT-6, computer use"
+      ],
+      "also": []
+    },
+    {
+      "id": "5bt82lvtvv",
+      "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+      "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
+      "host": "infoq.com",
+      "summary": "AWS has open-sourced the Agent Tokenomics Framework, a reference implementation for controlling the token cost of multi-agent applications on Amazon Bedrock AgentCore. By Daniel Dominguez",
+      "publishedAt": "2026-12-14T17:20:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 30.8,
+      "reasons": [
+        "Matched: AI Agent, multi-agent"
+      ],
+      "also": []
+    },
+    {
+      "id": "nhxg7l1s6g",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "host": "blog.google",
+      "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "source": {
+        "id": "google-gemini",
+        "name": "Google Keyword - Gemini"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 30.7,
+      "reasons": [
+        "Official announcement",
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "lnly3bmivq",
+      "title": "Production AI Playbook: Extending AI Agent capabilities in workflows",
+      "url": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/",
+      "host": "blog.n8n.io",
+      "summary": "An agent with no tools can reason but not act. This post covers how to connect agents to the tools, APIs, models, and services in your stack, and how to stay in control as you do, with five hands-on n8n exercises.",
+      "publishedAt": "2026-12-14T15:51:11.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 30.4,
+      "reasons": [
+        "Matched: AI Agent, n8n"
+      ],
+      "also": []
+    },
+    {
+      "id": "rqu584rxv9",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "host": "interconnects.ai",
+      "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+      "publishedAt": "2026-12-14T13:46:03.000Z",
+      "source": {
+        "id": "interconnects",
+        "name": "Interconnects (Nathan Lambert)"
+      },
+      "section": "essays",
+      "topic": "models",
+      "score": 30,
+      "reasons": [
+        "From a followed writer",
+        "Matched: DeepSeek, Qwen, Kimi"
+      ],
+      "also": []
+    },
+    {
+      "id": "h1qh06l6sa",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "host": "huggingface.co",
+      "summary": "",
+      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face blog"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 29.8,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "rrxic88zt2",
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "host": "lucumr.pocoo.org",
+      "summary": "",
+      "publishedAt": "2026-12-14T06:21:04.264Z",
+      "source": {
+        "id": "lobsters-ai",
+        "name": "Lobsters - ai / ml / vibecoding tags"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 29.7,
+      "reasons": [
+        "51 points · 18 comments on Lobsters"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Lobsters",
+        "url": "https://lobste.rs/s/byrvks/language_for_nobody",
+        "points": 51,
+        "comments": 18
+      }
+    },
+    {
+      "id": "onzkcdr7gg",
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "host": "blog.github.com",
+      "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir…",
+      "publishedAt": "2026-12-14T20:10:38.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 29.4,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "65cbvvg6vn",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "host": "techcrunch.com",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 29.3,
+      "reasons": [
+        "Matched: OpenAI, computer use"
+      ],
+      "also": []
+    },
+    {
+      "id": "gzphjnlpv7",
+      "title": "An interview with Sam Altman, who likens controlling a Mac by voice at human speed through Skydive to the shift from mouse and keyboard to multitouch",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzI3NTE1MiwiZXhwIjoxNzk3ODc5OTUyLCJhcnRpY2xlSWQiOiJUUFdNOEpOM04wOTQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.TLHhvgBLgmY1SnrG_gkrFz8QJump3zVARnoy0CG411Q",
+      "host": "bloomberg.com",
+      "summary": "OpenAI is rolling out a new ChatGPT feature that lets users control their computers by voice at speeds meant to match or exceed those of a person…",
+      "publishedAt": "2026-12-14T19:30:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 29.3,
+      "reasons": [
+        "Matched: OpenAI, ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "2ndazbo27x",
+      "title": "The UK CMA imposes an interim order requiring Meta to keep rival AI agents on WhatsApp as it probes whether the company is favoring its own AI tools on the app",
+      "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/",
+      "host": "reuters.com",
+      "summary": "Britain's competition regulator said on Monday it has imposed an interim order requiring Meta (META.O) to allow rival AI agents…",
+      "publishedAt": "2026-12-14T18:50:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 29.1,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "bu35uh12uv",
+      "title": "Package firewall now supports Python packages",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+      "host": "blog.github.com",
+      "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages.",
+      "publishedAt": "2026-12-14T18:23:16.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 29,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "rqayeeoimo",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "host": "developers.googleblog.com",
+      "summary": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and verifiable governance.",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "google-developers",
+        "name": "Google Developers Blog"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 28.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "iy94n3et7v",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T17:25:06.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 28.8,
+      "reasons": [
+        "126 points · 14 comments on Hacker News",
+        "Matched: post-training"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50893397",
+        "points": 126,
+        "comments": 14
+      }
+    },
+    {
+      "id": "ojw3csg5x6",
+      "title": "horb of the mivvel",
+      "url": "https://dn42.burble.com/additional/horb/",
+      "host": "dn42.burble.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T09:48:46.521Z",
+      "source": {
+        "id": "lobsters-ai",
+        "name": "Lobsters - ai / ml / vibecoding tags"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 28.2,
+      "reasons": [
+        "36 points · 5 comments on Lobsters"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Lobsters",
+        "url": "https://lobste.rs/s/bbxemn/horb_mivvel",
+        "points": 36,
+        "comments": 5
+      }
+    },
+    {
+      "id": "ip7voe15lz",
+      "title": "Sources: Nscale explored a merger with data center partner Ionic to gain a backdoor public listing and tap Ionic's $561M cash, but the talks recently ended",
+      "url": "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/",
+      "host": "reuters.com",
+      "summary": "British AI cloud company Nscale explored a merger with data-center partner Ionic Digital (IOND.O) to gain a backdoor stock market listing…",
+      "publishedAt": "2026-12-14T22:30:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 27.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "4j2j98ja40",
+      "title": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more",
+      "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
+      "host": "macrumors.com",
+      "summary": "Apple today released macOS Golden Gate 27.3, an update for the macOS 27.3 operating system that came out in September. macOS 27.3 comes…",
+      "publishedAt": "2026-12-14T18:55:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 27.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "p9f0evc3gy",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "host": "technologyreview.com",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "source": {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "1kv9c6a0wp",
+      "title": "Introducing the reseller program for the Claude Partner Network",
+      "url": "https://claude.com/resources/articles/introducing-reseller-program",
+      "host": "claude.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 26.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "fqtya0jq0q",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "host": "developers.googleblog.com",
+      "summary": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and…",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "google-developers",
+        "name": "Google Developers Blog"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 26.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "q0dd0zziq9",
+      "title": "Make your own phone widgets with Claude",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "host": "claude.com",
+      "summary": "You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started.",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 26.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "qzvm70iiwf",
+      "title": "Introducing a model router for Claude Enterprise",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "host": "claude.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "industry",
+      "score": 26.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "kdnufcia5g",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "host": "theverge.com",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind…",
+      "publishedAt": "2026-12-14T17:37:01.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "fda73c0qit",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "host": "blog.cloudflare.com",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "publishedAt": "2026-12-14T17:16:25.000Z",
+      "source": {
+        "id": "cloudflare-ai",
+        "name": "Cloudflare blog - AI tag"
+      },
+      "section": "automation",
+      "topic": "policy",
+      "score": 26.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "p3tjngcqdb",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "host": "arstechnica.com",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "publishedAt": "2026-12-14T17:00:04.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 26.7,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "lpty43gmsr",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "host": "techcrunch.com",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 26.7,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "4w6inetu28",
+      "title": "Introducing SCIM provisioning: n8n access that follows your identity provider",
+      "url": "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/",
+      "host": "blog.n8n.io",
+      "summary": "n8n Enterprise now supports SCIM 2.0 user provisioning, so n8n accounts are created, updated and deactivated from the identity provider your IT team already manages.",
+      "publishedAt": "2026-12-14T15:57:54.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 26.5,
+      "reasons": [
+        "Matched: n8n"
+      ],
+      "also": []
+    },
+    {
+      "id": "dtix1w2d24",
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "host": "theverge.com",
+      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack…",
+      "publishedAt": "2026-12-14T15:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "f7wuevrequ",
+      "title": "Building a photorealistic browser game with GPT-6.3 Astra",
+      "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+      "host": "developers.openai.com",
+      "summary": "How I asked GPT-6.3 Astra to implement cinematic lighting techniques in a custom engine.",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "source": {
+        "id": "openai-developers",
+        "name": "OpenAI Developers blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 26,
+      "reasons": [
+        "Official announcement",
+        "Matched: GPT-6"
+      ],
+      "also": []
+    },
+    {
+      "id": "b4gr9sw8r7",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "host": "designboom.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T12:20:10.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 25.9,
+      "reasons": [
+        "68 points · 46 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50888828",
+        "points": 68,
+        "comments": 46
+      }
+    },
+    {
+      "id": "oxi9b5gmg0",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-14T18:25:33.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 25.7,
+      "reasons": [
+        "40 points · 65 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50894420",
+        "points": 40,
+        "comments": 65
+      }
+    },
+    {
+      "id": "8eqwes590d",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "host": "arstechnica.com",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "publishedAt": "2026-12-14T12:00:59.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 25.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "o1apmqqt55",
+      "title": "Claude Code 2.1.347",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "host": "github.com",
+      "summary": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+      "publishedAt": "2026-12-14T19:55:28.000Z",
+      "source": {
+        "id": "gh-claude-code",
+        "name": "Claude Code releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 25.4,
+      "reasons": [
+        "New release",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anthropics/claude-code",
+        "version": "2.1.347"
+      }
+    },
+    {
+      "id": "qtpw2xmk9j",
+      "title": "Differences between Ethics and Regulation in AI Development",
+      "url": "https://www.infoq.com/news/2026/12/ethics-regulation-AI-software/",
+      "host": "infoq.com",
+      "summary": "AI failures affect real people. In her QCon London talk Ethical AI is an Engineering Problem, Clara Higuera recommended treating ethics as a tool that should be engineered across the AI lifecycle. She suggested asking questions about fairness, explainability and transparency, privacy, security, sustainability, monitoring, and accountability, to help embed principles into your AI systems.",
+      "publishedAt": "2026-12-14T10:40:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 25.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "f24vtxq2r2",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "host": "technologyreview.com",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "source": {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "4a9gmzvqpy",
+      "title": "New channels for n8n Agents: Microsoft Teams, WhatsApp (Business Platform), and your own apps",
+      "url": "https://blog.n8n.io/agent-channels/",
+      "host": "blog.n8n.io",
+      "summary": "Your n8n Agents (in preview) can now reach more of the places your colleagues and customers already are. We've added three channels: Microsoft Teams for work chat, WhatsApp for customers, and the API channel for your own apps and tools.",
+      "publishedAt": "2026-12-14T09:27:59.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 25,
+      "reasons": [
+        "Matched: n8n"
+      ],
+      "also": []
+    },
+    {
+      "id": "8ovreens0k",
+      "title": "Don't let infrastructure slow down your agent build",
+      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
+      "host": "claude.com",
+      "summary": "Enterprise agent projects are rarely delayed because the agent is too hard to build. More often, they are blocked on data, access, and infrastructure.",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 24.9,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "3mbtsrs7hm",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "host": "techcrunch.com",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "publishedAt": "2026-12-14T20:41:52.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 23.5,
+      "reasons": [
+        "Matched: Perplexity"
+      ],
+      "also": []
+    },
+    {
+      "id": "9jy4tw94v7",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder.",
+      "publishedAt": "2026-12-14T20:08:32.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 23.4,
+      "reasons": [
+        "Matched: OpenAI, ChatGPT, computer use"
+      ],
+      "also": []
+    },
+    {
+      "id": "rzhroujx48",
+      "title": "AI cyberattacks will be good for software engineers",
+      "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+      "host": "seangoedecke.com",
+      "summary": "The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and rebuilt. Thin stone walls were replaced with thick earth ramparts that could absorb the impact of cannon. Bastions were made squat and strong, so the recoil of defensive artillery would not tear them apart.",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "source": {
+        "id": "sean-goedecke",
+        "name": "Sean Goedecke"
+      },
+      "section": "essays",
+      "topic": "industry",
+      "score": 22,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "ejwl6f26kv",
+      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance.",
+      "publishedAt": "2026-12-14T19:48:19.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 21.3,
+      "reasons": [
+        "Matched: OpenAI, ChatGPT, Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "hv41hap4uc",
+      "title": "OpenAI Agents SDK (Python) 1.0.0-alpha.7",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+      "host": "github.com",
+      "summary": "Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.",
+      "publishedAt": "2026-12-14T18:56:50.000Z",
+      "source": {
+        "id": "gh-openai-agents-python",
+        "name": "OpenAI Agents SDK (Python) releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 21.1,
+      "reasons": [
+        "New release",
+        "Matched: OpenAI, Agents SDK"
+      ],
+      "also": [],
+      "release": {
+        "repo": "openai/openai-agents-python",
+        "version": "1.0.0-alpha.7"
+      }
+    },
+    {
+      "id": "m1ohen0sjo",
+      "title": "Temporal Product Edition: December 2026",
+      "url": "https://temporal.io/blog/december-2026-temporal-product-edition",
+      "host": "temporal.io",
+      "summary": "Temporal Labs is here, Temporal Cloud gets a monthly usage credit, and a round of updates to help you build, ship, and run durable apps and agents.",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "temporal-blog",
+        "name": "Temporal blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 20.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "qq9h1nl66u",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "host": "microsoft.com",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more effectively than the existing approaches tested. The results point to AI safeguards that can remain resilient even when refusal fails.",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "source": {
+        "id": "microsoft-research",
+        "name": "Microsoft Research blog"
+      },
+      "section": "labs",
+      "topic": "research",
+      "score": 20.7,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "ef3pbh2nq2",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "host": "blogs.nvidia.com",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots…",
+      "publishedAt": "2026-12-14T17:00:57.000Z",
+      "source": {
+        "id": "nvidia-blog",
+        "name": "NVIDIA Blog"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 20.7,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "2iv5k4eijf",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "host": "techcrunch.com",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 20.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "r8ketypd5e",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "host": "techcrunch.com",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 20.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "9q2njs1fqf",
+      "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+      "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+      "host": "the-decoder.com",
+      "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\"",
+      "publishedAt": "2026-12-14T15:19:57.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 20.3,
+      "reasons": [
+        "Matched: OpenAI, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "rofyr7hy17",
+      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "host": "theregister.com",
+      "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
+      "publishedAt": "2026-12-14T22:02:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 19.8,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "a0h2l5yxgw",
+      "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+      "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+      "host": "theregister.com",
+      "summary": "The play's the thing, wherein we'll catch the model thinking",
+      "publishedAt": "2026-12-14T20:36:27.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 19.5,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "4umkplscin",
+      "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "host": "the-decoder.com",
+      "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages.",
+      "publishedAt": "2026-12-14T18:52:49.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 19.1,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "stk780hpqt",
+      "title": "WAG with Passport: Giving AI Agents Scoped API Access",
+      "url": "https://blog.postman.com/wag-with-passport-giving-ai-agents-scoped-api-access/",
+      "host": "blog.postman.com",
+      "summary": "Learn how Workload Authorization Grant (WAG) gives AI agents their own identity, and how Passport turns it into scoped, safe access to any API.",
+      "publishedAt": "2026-12-14T16:00:00.000Z",
+      "source": {
+        "id": "postman-blog",
+        "name": "Postman blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 18.5,
+      "reasons": [
+        "Matched: AI Agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "s3akpb2qtg",
+      "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+      "host": "the-decoder.com",
+      "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder.",
+      "publishedAt": "2026-12-14T14:31:53.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 18.2,
+      "reasons": [
+        "Matched: ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "tf1q520nbo",
+      "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+      "host": "404media.co",
+      "summary": "Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features’ rollout.",
+      "publishedAt": "2026-12-14T21:28:01.000Z",
+      "source": {
+        "id": "404media",
+        "name": "404 Media"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.7,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "l16os6z19c",
+      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+      "host": "theregister.com",
+      "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs",
+      "publishedAt": "2026-12-14T19:15:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 17.2,
+      "reasons": [
+        "Matched: DeepSeek"
+      ],
+      "also": []
+    },
+    {
+      "id": "ra3h87g1wp",
+      "title": "Custom AI chips could teach Broadcom's customers to cut it out",
+      "url": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+      "host": "theregister.com",
+      "summary": "AI does Apple better than Apple does AI",
+      "publishedAt": "2026-12-14T09:31:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 15,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "63wfxmrtnq",
+      "title": "Skydive in the ChatGPT desktop app for Mac",
+      "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-14-skydive",
+      "host": "developers.openai.com",
+      "summary": "# Skydive in the ChatGPT desktop app for Mac",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "openai-codex-changelog",
+        "name": "OpenAI Codex changelog"
+      },
+      "section": "releases",
+      "topic": "models",
+      "score": 14.9,
+      "reasons": [
+        "New release",
+        "Matched: ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "8yuqr7ef6s",
+      "title": "LangSmith: v1 API removal moves to Feb 15, 2027",
+      "url": "https://docs.langchain.com/langsmith/changelog#december-7-14-2026",
+      "host": "docs.langchain.com",
+      "summary": "v1 API removal moves to Feb 15, 2027: LangSmith Cloud now removes deprecated v1 endpoints on Feb 15, 2027 instead of Jan 31. The Sunset header, the 410 brownout message, the in-app banner, the usage page, and SDK warnings all show the new date. The banner and its migration dialog also warn that some calls start failing on weekdays from January 11, and BYOC workspaces see the Feb 15 date instead of a release number.",
+      "publishedAt": "2026-12-14T17:11:42.000Z",
+      "source": {
+        "id": "langsmith-changelog",
+        "name": "LangSmith changelog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 14.7,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "nqf96oeafo",
+      "title": "Cross-Service Context for Your Agent: Webinar on Dec 15",
+      "url": "https://blog.postman.com/cross-service-context-for-your-agent-webinar-on-dec-15/",
+      "host": "blog.postman.com",
+      "summary": "Join our free Dec 15 webinar on the Postman Context Graph and find who depends on your API before you change it. Register on Luma or LinkedIn.",
+      "publishedAt": "2026-12-14T16:00:11.000Z",
+      "source": {
+        "id": "postman-blog",
+        "name": "Postman blog"
+      },
+      "section": "automation",
+      "topic": "agents",
+      "score": 14.5,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "aycxo75lbm",
+      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+      "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+      "host": "theregister.com",
+      "summary": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’",
+      "publishedAt": "2026-12-14T06:12:56.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 14.3,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "f601oxk5l8",
+      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+      "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+      "host": "theregister.com",
+      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+      "publishedAt": "2026-12-14T01:08:39.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 13.2,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "kc3ac74xfk",
+      "title": "Chat and Work are now in one place",
+      "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-14-chat-and-work",
+      "host": "developers.openai.com",
+      "summary": "# Chat and Work are now in one place",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "source": {
+        "id": "openai-codex-changelog",
+        "name": "OpenAI Codex changelog"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 12.9,
+      "reasons": [
+        "New release"
+      ],
+      "also": []
+    }
+  ]
+}
