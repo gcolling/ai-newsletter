@@ -1,0 +1,1605 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:49:22.429Z",
+  "window": {
+    "from": "2026-12-18T11:23:55.621Z",
+    "to": "2026-12-19T10:49:19.066Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "3kah3b3d23",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "host": "anthropic.com",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "anthropic-news",
+        "name": "Anthropic News"
+      },
+      "section": "labs",
+      "topic": "research",
+      "score": 74.1,
+      "reasons": [
+        "533 points · 561 comments on Hacker News",
+        "Official announcement",
+        "Matched: Anthropic, Claude, LLM"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50960304",
+        "points": 533,
+        "comments": 561
+      }
+    },
+    {
+      "id": "te293hz66o",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "host": "blog.google",
+      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "source": {
+        "id": "google-gemini",
+        "name": "Google Keyword - Gemini"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 61.7,
+      "reasons": [
+        "707 points · 578 comments on Hacker News",
+        "Official announcement",
+        "Matched: Gemini"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50953587",
+        "points": 707,
+        "comments": 578
+      }
+    },
+    {
+      "id": "akfsruj8qe",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T16:15:01.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 45.8,
+      "reasons": [
+        "676 points · 389 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50953345",
+        "points": 676,
+        "comments": 389
+      }
+    },
+    {
+      "id": "18vm4yegua",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "host": "modulovalue.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T23:17:24.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 40.6,
+      "reasons": [
+        "479 points · 115 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50958822",
+        "points": 479,
+        "comments": 115
+      }
+    },
+    {
+      "id": "6vrcos8dpz",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "host": "openai.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T16:04:39.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 40,
+      "reasons": [
+        "442 points · 201 comments on Hacker News",
+        "Matched: GPT‑Live"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50953208",
+        "points": 442,
+        "comments": 201
+      }
+    },
+    {
+      "id": "e5qvihhzdg",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "host": "openai.com",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "research",
+      "score": 40,
+      "reasons": [
+        "Official announcement",
+        "Matched: OpenAI, Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "faejiku3ew",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "host": "openai.com",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 40,
+      "reasons": [
+        "Official announcement",
+        "Matched: ChatGPT, Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "cxurq6c4bq",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "host": "latent.space",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "industry",
+      "score": 38.8,
+      "reasons": [
+        "From a followed writer",
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "pavxfmjciv",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "host": "openai.com",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 38,
+      "reasons": [
+        "Official announcement",
+        "Matched: OpenAI, Kimi"
+      ],
+      "also": []
+    },
+    {
+      "id": "cydnskcb4q",
+      "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+      "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "host": "thenewstack.io",
+      "summary": "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in",
+      "publishedAt": "2026-12-18T21:00:00.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 36.5,
+      "reasons": [
+        "Covered by 2 outlets",
+        "Matched: open-weight"
+      ],
+      "also": [
+        {
+          "source": "The Decoder",
+          "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+        }
+      ]
+    },
+    {
+      "id": "dj8blw16h7",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "host": "openai.com",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "industry",
+      "score": 36,
+      "reasons": [
+        "Official announcement",
+        "Matched: ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "oduuzluznt",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "host": "openai.com",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 36,
+      "reasons": [
+        "Official announcement",
+        "Matched: GPT-5"
+      ],
+      "also": []
+    },
+    {
+      "id": "93darpvw9l",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T19:57:18.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 35.9,
+      "reasons": [
+        "311 points · 94 comments on Hacker News",
+        "Matched: Mistral"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50956530",
+        "points": 311,
+        "comments": 94
+      }
+    },
+    {
+      "id": "hoftdaje32",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "host": "huggingface.co",
+      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 35.8,
+      "reasons": [
+        "342 upvotes on Hugging Face",
+        "Matched: Foundation Models"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 342,
+        "arxivId": "2612.23279"
+      }
+    },
+    {
+      "id": "tnik1k8gvc",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T16:59:32.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 34,
+      "reasons": [
+        "175 points · 237 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50954030",
+        "points": 175,
+        "comments": 237
+      }
+    },
+    {
+      "id": "itchmxr4sl",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T20:30:37.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "research",
+      "score": 33.8,
+      "reasons": [
+        "150 points · 233 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50956920",
+        "points": 150,
+        "comments": 233
+      }
+    },
+    {
+      "id": "klp2z701m4",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "host": "latent.space",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "agents",
+      "score": 33.7,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "5adp6s3ud8",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+      "host": "about.fb.com",
+      "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products.",
+      "publishedAt": "2026-12-18T20:00:47.000Z",
+      "source": {
+        "id": "meta-ai-news",
+        "name": "Meta Newsroom - AI tag"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 32.2,
+      "reasons": [
+        "Official announcement",
+        "Matched: AI agent, superintelligence"
+      ],
+      "also": []
+    },
+    {
+      "id": "b6v3gyxdls",
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "host": "blog.github.com",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…",
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 31.9,
+      "reasons": [
+        "Official announcement",
+        "Matched: Gemini, Copilot, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "1gfgbklyw4",
+      "title": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries",
+      "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+      "host": "ft.com",
+      "summary": "Coders capable of using AI agents can command much higher salaries, according to recruitment data",
+      "publishedAt": "2026-12-19T07:20:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 31.1,
+      "reasons": [
+        "Matched: agentic, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "gtjis83wxs",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "host": "latent.space",
+      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "industry",
+      "score": 30.9,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "apq4aj6mdx",
+      "title": "Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+      "url": "https://thenewstack.io/perplexity-engineering-coding-agent/",
+      "host": "thenewstack.io",
+      "summary": "Perplexity is the latest company to throw its hat in the AI coding agent ring with Thursday’s launch of Perplexity",
+      "publishedAt": "2026-12-18T16:01:47.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "tools",
+      "score": 29.2,
+      "reasons": [
+        "Matched: Perplexity, coding agent, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "mtpbfg595a",
+      "title": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature",
+      "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+      "host": "ft.com",
+      "summary": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations.",
+      "publishedAt": "2026-12-19T06:50:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 29,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "2hmagejo6e",
+      "title": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+      "host": "scmp.com",
+      "summary": "Alibaba Group Holding's annualised recurring revenue (ARR) from artificial intelligence models and application services…",
+      "publishedAt": "2026-12-19T06:35:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 28.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "599aao74kn",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "host": "theverge.com",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI…",
+      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 28.4,
+      "reasons": [
+        "Matched: Anthropic, Claude, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "dqsov1rlvr",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "host": "blog.github.com",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+      "publishedAt": "2026-12-18T19:18:01.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 28,
+      "reasons": [
+        "Official announcement",
+        "Matched: Copilot"
+      ],
+      "also": []
+    },
+    {
+      "id": "547rak64sd",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "host": "huggingface.co",
+      "summary": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 28,
+      "reasons": [
+        "Official announcement",
+        "Matched: Qwen4, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "74nj1u7bdq",
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "host": "developers.googleblog.com",
+      "summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "google-developers",
+        "name": "Google Developers Blog"
+      },
+      "section": "labs",
+      "topic": "industry",
+      "score": 28,
+      "reasons": [
+        "Official announcement",
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "setfzevii0",
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "host": "developers.googleblog.com",
+      "summary": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "google-developers",
+        "name": "Google Developers Blog"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 28,
+      "reasons": [
+        "Official announcement",
+        "Matched: agentic, Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "sfm8t3bn8r",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "host": "developers.googleblog.com",
+      "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "google-developers",
+        "name": "Google Developers Blog"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 28,
+      "reasons": [
+        "Official announcement",
+        "Matched: Fine-Tuning, Gemma"
+      ],
+      "also": []
+    },
+    {
+      "id": "t6knb2mtww",
+      "title": "Seven security projects for defenders to start now",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "host": "claude.com",
+      "summary": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "policy",
+      "score": 28,
+      "reasons": [
+        "Official announcement",
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "tk7ug6v56d",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "host": "claude.com",
+      "summary": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 28,
+      "reasons": [
+        "Official announcement",
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "naihgp69wn",
+      "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "host": "cnbc.com",
+      "summary": "An abandoned Nestlé factory in upstate New York, roughly 90 miles south of the Canadian border by car…",
+      "publishedAt": "2026-12-19T10:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "muo3v90h68",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "host": "apnews.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T18:16:57.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 27.6,
+      "reasons": [
+        "115 points · 62 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50955160",
+        "points": 115,
+        "comments": 62
+      }
+    },
+    {
+      "id": "lrfnmicyqr",
+      "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users",
+      "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+      "host": "axios.com",
+      "summary": "Meta is taking a step toward turning people's conversations with its Muse AI agent into fuel for its advertising business, with a move being announced late Friday.",
+      "publishedAt": "2026-12-19T00:15:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 27.3,
+      "reasons": [
+        "Matched: AI agent"
+      ],
+      "also": []
+    },
+    {
+      "id": "5lfb2rxeov",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "host": "theverge.com",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at…",
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 27,
+      "reasons": [
+        "Matched: ChatGPT, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "aufj1ifm4a",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "host": "blog.github.com",
+      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).",
+      "publishedAt": "2026-12-18T13:37:18.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 26.6,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "pocemoiftn",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "host": "blog.github.com",
+      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.",
+      "publishedAt": "2026-12-18T13:32:36.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 26.5,
+      "reasons": [
+        "Official announcement",
+        "Matched: Copilot"
+      ],
+      "also": []
+    },
+    {
+      "id": "6xypo3m2u4",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "host": "techcrunch.com",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 26.4,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "ikoajl3atp",
+      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "url": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/",
+      "host": "infoq.com",
+      "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 26.2,
+      "reasons": [
+        "Matched: Agentic, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "sljnegt7qm",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "host": "blog.github.com",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…",
+      "publishedAt": "2026-12-18T19:13:01.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 26,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "76li57bfma",
+      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "host": "developers.googleblog.com",
+      "summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "google-developers",
+        "name": "Google Developers Blog"
+      },
+      "section": "labs",
+      "topic": "infra",
+      "score": 26,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "ck6vyi0rli",
+      "title": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "host": "claude.com",
+      "summary": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "claude-blog",
+        "name": "Claude blog"
+      },
+      "section": "labs",
+      "topic": "policy",
+      "score": 26,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "lmitri0qkl",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "host": "arstechnica.com",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "publishedAt": "2026-12-18T17:00:22.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.4,
+      "reasons": [
+        "Matched: Anthropic, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "ipkx0b1b0s",
+      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI",
+      "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/",
+      "host": "thenewstack.io",
+      "summary": "“Seeing is believing,” “a picture is worth a thousand words,” “actions speak louder than words,” and a million other sayings",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 25.4,
+      "reasons": [
+        "Matched: ChatGPT, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "1kc3yhw3fv",
+      "title": "Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens",
+      "url": "https://thenewstack.io/google-gemini-helium-model/",
+      "host": "thenewstack.io",
+      "summary": "Google on Friday launched Gemini Helium, a new mid-tier model built for coding agents and other high-volume work. For most",
+      "publishedAt": "2026-12-18T16:53:08.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 25.4,
+      "reasons": [
+        "Matched: Gemini, coding agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "b4i7joyg69",
+      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/",
+      "host": "infoq.com",
+      "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified loops in which an agent earns each permission with evidence.",
+      "publishedAt": "2026-12-18T16:18:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 25.3,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "avn07osufy",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "host": "techcrunch.com",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 25.2,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "p4gdwtmkhc",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "host": "techcrunch.com",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 25.2,
+      "reasons": [
+        "Matched: OpenAI, ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "on6svcaunh",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "host": "theverge.com",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported…",
+      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 24.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "epq2u2n9wv",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "host": "techcrunch.com",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "publishedAt": "2026-12-18T22:19:44.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 24.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "3g6nt7vxca",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "host": "arstechnica.com",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "publishedAt": "2026-12-18T21:59:31.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 24.7,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "c2514hyz9p",
+      "title": "Claude Code 2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "host": "github.com",
+      "summary": "Skills from MCP servers are now generally available",
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "source": {
+        "id": "gh-claude-code",
+        "name": "Claude Code releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 24.4,
+      "reasons": [
+        "New release",
+        "Matched: Claude, MCP"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anthropics/claude-code",
+        "version": "2.1.353"
+      }
+    },
+    {
+      "id": "fi8b0y5zec",
+      "title": "Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "host": "docs.cloud.google.com",
+      "summary": "",
+      "publishedAt": "2026-12-18T16:24:46.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 23.7,
+      "reasons": [
+        "89 points · 21 comments on Hacker News",
+        "Matched: Gemini"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50953462",
+        "points": 89,
+        "comments": 21
+      }
+    },
+    {
+      "id": "ok2ps0spr3",
+      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "host": "the-decoder.com",
+      "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices.",
+      "publishedAt": "2026-12-19T08:50:32.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 23.5,
+      "reasons": [
+        "Matched: GPT-6, OpenAI, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "9b6cu5g0od",
+      "title": "What we shipped on Docker Hub in 2026",
+      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+      "host": "docker.com",
+      "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building software. They can now make many of the decisions developers...",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "source": {
+        "id": "docker-blog",
+        "name": "Docker blog"
+      },
+      "section": "automation",
+      "topic": "tools",
+      "score": 23.4,
+      "reasons": [
+        "Matched: coding agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "5ej9qyza68",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "host": "huggingface.co",
+      "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources…",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 23.4,
+      "reasons": [
+        "63 upvotes on Hugging Face",
+        "Matched: frontier models"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 63,
+        "arxivId": "2612.29160"
+      }
+    },
+    {
+      "id": "sr0zbqn1r6",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "host": "arstechnica.com",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "publishedAt": "2026-12-18T16:33:45.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 23.3,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "nyu5huliny",
+      "title": "New in n8n Agents: Guardrails",
+      "url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
+      "host": "blog.n8n.io",
+      "summary": "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.” Most of the time, the model listens. But “most of the time” isn’t good",
+      "publishedAt": "2026-12-18T16:04:34.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 23.2,
+      "reasons": [
+        "Matched: n8n"
+      ],
+      "also": []
+    },
+    {
+      "id": "5ywvely0j8",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "host": "huggingface.co",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 22.6,
+      "reasons": [
+        "75 upvotes on Hugging Face",
+        "Matched: AGI"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 75,
+        "arxivId": "2612.28817"
+      }
+    },
+    {
+      "id": "1rormsmoqd",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "host": "arstechnica.com",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "publishedAt": "2026-12-18T17:59:32.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 21.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "3znur2xot0",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "host": "the-decoder.com",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost.",
+      "publishedAt": "2026-12-18T18:34:29.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 19.8,
+      "reasons": [
+        "Matched: Gemini, AI agents, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "fiyfey544b",
+      "title": "OpenAI Agents SDK (Python) 0.28.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "host": "github.com",
+      "summary": "add an optional typed A2A client for Python agents (#6725) (80deee4)",
+      "publishedAt": "2026-12-18T17:09:32.000Z",
+      "source": {
+        "id": "gh-openai-agents-python",
+        "name": "OpenAI Agents SDK (Python) releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 19.5,
+      "reasons": [
+        "New release",
+        "Matched: OpenAI, Agents SDK, A2A"
+      ],
+      "also": [],
+      "release": {
+        "repo": "openai/openai-agents-python",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "id": "57rydu3zrv",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "host": "huggingface.co",
+      "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality…",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 18.7,
+      "reasons": [
+        "56 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 56,
+        "arxivId": "2612.29238"
+      }
+    },
+    {
+      "id": "pp6yc9e3uo",
+      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "host": "the-decoder.com",
+      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google.",
+      "publishedAt": "2026-12-18T11:49:29.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 18.1,
+      "reasons": [
+        "Matched: Mistral, open-weight, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "l1rbbd9e74",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "url": "https://huggingface.co/papers/2612.27404",
+      "host": "huggingface.co",
+      "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 17.9,
+      "reasons": [
+        "49 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 49,
+        "arxivId": "2612.27404"
+      }
+    },
+    {
+      "id": "f4bvykz3b8",
+      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too.",
+      "publishedAt": "2026-12-18T17:43:37.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 17.6,
+      "reasons": [
+        "Matched: GPT-Live, ChatGPT, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "lo5kjvyc7m",
+      "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+      "host": "theregister.com",
+      "summary": "Turns out LLMs are far better at pinning down problems when the clues are already in context",
+      "publishedAt": "2026-12-18T20:47:01.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 16.4,
+      "reasons": [
+        "Matched: Open-weight, LLMs"
+      ],
+      "also": []
+    },
+    {
+      "id": "gsst1c7dvc",
+      "title": "Perplexity's new agent collaborates with a medley of models",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816",
+      "host": "theregister.com",
+      "summary": "Perplexity for Engineering adds to its namesake company's confusing product lineup",
+      "publishedAt": "2026-12-18T21:24:17.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 14.6,
+      "reasons": [
+        "Matched: Perplexity"
+      ],
+      "also": []
+    },
+    {
+      "id": "ockyhu9n3j",
+      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+      "host": "the-decoder.com",
+      "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting.",
+      "publishedAt": "2026-12-18T13:22:46.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 14.5,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "rhhpzc4qu5",
+      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+      "host": "theregister.com",
+      "summary": "The EFF wants to know",
+      "publishedAt": "2026-12-18T16:55:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 13.4,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "2i5qof9r0o",
+      "title": "crewAI 1.15.54",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54",
+      "host": "github.com",
+      "summary": "Fix import of crewai and crewai-tools on a default install",
+      "publishedAt": "2026-12-19T01:12:48.000Z",
+      "source": {
+        "id": "gh-crewai",
+        "name": "crewAI releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 11.5,
+      "reasons": [
+        "New release",
+        "Matched: crewAI"
+      ],
+      "also": [],
+      "release": {
+        "repo": "crewAIInc/crewAI",
+        "version": "1.15.54"
+      }
+    },
+    {
+      "id": "dhtihx5b6p",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "host": "blog.github.com",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "source": {
+        "id": "github-blog-ai",
+        "name": "GitHub Blog - AI & ML"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 11.2,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "db1kcwxq7l",
+      "title": "MCP Python SDK 2.4.0",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "host": "github.com",
+      "summary": "Version 2.4.0 adds four major features:",
+      "publishedAt": "2026-12-18T23:33:21.000Z",
+      "source": {
+        "id": "gh-mcp-python-sdk",
+        "name": "MCP Python SDK releases"
+      },
+      "section": "releases",
+      "topic": "automation",
+      "score": 11.1,
+      "reasons": [
+        "New release",
+        "Matched: MCP"
+      ],
+      "also": [],
+      "release": {
+        "repo": "modelcontextprotocol/python-sdk",
+        "version": "2.4.0"
+      }
+    },
+    {
+      "id": "11dv5ov7r4",
+      "title": "OpenHands 1.57.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0",
+      "host": "github.com",
+      "summary": "feat(factories): add an Overview page with run totals",
+      "publishedAt": "2026-12-18T20:45:24.000Z",
+      "source": {
+        "id": "gh-openhands",
+        "name": "OpenHands releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 10.4,
+      "reasons": [
+        "New release",
+        "Matched: OpenHands"
+      ],
+      "also": [],
+      "release": {
+        "repo": "OpenHands/OpenHands",
+        "version": "1.57.0"
+      }
+    },
+    {
+      "id": "iuc47nuqge",
+      "title": "opencode 2.6.4",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
+      "host": "github.com",
+      "summary": "Sessions sidebar is back and consolidated: Set it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs in your own order (or all recent sessions). Want more structure? Group open tabs by project, add shared sections, or group Recent by status (Unread, Running, Recent) with Hide — all optional.",
+      "publishedAt": "2026-12-18T11:30:33.000Z",
+      "source": {
+        "id": "gh-opencode",
+        "name": "opencode releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 8,
+      "reasons": [
+        "New release",
+        "Matched: opencode"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anomalyco/opencode",
+        "version": "2.6.4"
+      }
+    }
+  ]
+}
