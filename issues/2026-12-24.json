@@ -1,0 +1,1363 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T12:32:46.170Z",
+  "window": {
+    "from": "2026-12-23T12:23:17.757Z",
+    "to": "2026-12-24T12:32:39.626Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "22d2n3ei4k",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "host": "openai.com",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "agents",
+      "score": 68.5,
+      "reasons": [
+        "402 points · 395 comments on Hacker News",
+        "Official announcement",
+        "Matched: OpenAI, AI agents"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51032133",
+        "points": 402,
+        "comments": 395
+      }
+    },
+    {
+      "id": "k6pkaikbny",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-23T08:57:45.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "policy",
+      "score": 43,
+      "reasons": [
+        "527 points · 430 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51020354",
+        "points": 527,
+        "comments": 430
+      }
+    },
+    {
+      "id": "j07o3sihwa",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-23T19:26:21.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 42.3,
+      "reasons": [
+        "543 points · 213 comments on Hacker News",
+        "Matched: OpenAI"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51027707",
+        "points": 543,
+        "comments": 213
+      }
+    },
+    {
+      "id": "di8wa2s80u",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "host": "micjm.com",
+      "summary": "",
+      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 41.8,
+      "reasons": [
+        "526 points · 253 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51030873",
+        "points": 526,
+        "comments": 253
+      }
+    },
+    {
+      "id": "q4ko5mene5",
+      "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "host": "symbolic.software",
+      "summary": "- 1. Note 000007: A quantum ML-DSA proof slower than just breaking ML-DSA",
+      "publishedAt": "2026-12-24T07:20:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 41,
+      "reasons": [
+        "118 points · 25 comments on Hacker News",
+        "Matched: Anthropic, Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51022452",
+        "points": 118,
+        "comments": 25
+      }
+    },
+    {
+      "id": "fd2gm89p97",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "host": "notebookcheck.net",
+      "summary": "",
+      "publishedAt": "2026-12-23T13:19:20.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 41,
+      "reasons": [
+        "587 points · 186 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51022703",
+        "points": 587,
+        "comments": 186
+      }
+    },
+    {
+      "id": "q0xsi7rrup",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "host": "adriankrebs.ch",
+      "summary": "",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 40.5,
+      "reasons": [
+        "453 points · 212 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51026332",
+        "points": 453,
+        "comments": 212
+      }
+    },
+    {
+      "id": "r0am96ejx9",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "host": "platform.kimi.ai",
+      "summary": "",
+      "publishedAt": "2026-12-23T06:27:34.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 39.7,
+      "reasons": [
+        "522 points · 182 comments on Hacker News",
+        "Matched: Kimi"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51019176",
+        "points": 522,
+        "comments": 182
+      }
+    },
+    {
+      "id": "4rq4wm1ux8",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "host": "latent.space",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "publishedAt": "2026-12-24T08:09:05.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "agents",
+      "score": 38.9,
+      "reasons": [
+        "From a followed writer",
+        "Matched: OpenAI, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "otrd2elk20",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-23T16:13:27.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 37.6,
+      "reasons": [
+        "255 points · 354 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51025030",
+        "points": 255,
+        "comments": 354
+      }
+    },
+    {
+      "id": "cok53riu2n",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "host": "devin.ai",
+      "summary": "",
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "research",
+      "score": 37.5,
+      "reasons": [
+        "392 points · 139 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51030851",
+        "points": 392,
+        "comments": 139
+      }
+    },
+    {
+      "id": "hdlrvrvsyp",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "host": "latent.space",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 36.6,
+      "reasons": [
+        "From a followed writer",
+        "Matched: OpenAI, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "8dv6hyup2k",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "host": "openai.com",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 36,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "rqm10g5qo8",
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "host": "the-decoder.com",
+      "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\"",
+      "publishedAt": "2026-12-23T20:23:10.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 31.8,
+      "reasons": [
+        "98 points · 90 comments on Hacker News",
+        "Matched: Anthropic, AI agents"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51028795",
+        "points": 98,
+        "comments": 90
+      }
+    },
+    {
+      "id": "cykfvjuot4",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "host": "technologyreview.com",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "source": {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 31.4,
+      "reasons": [
+        "Matched: Anthropic, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "ndg2xcbv0s",
+      "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "host": "microsoft.com",
+      "summary": "By Microsoft Security Research and Microsoft Threat Intelligence",
+      "publishedAt": "2026-12-24T07:25:03.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 30.7,
+      "reasons": [
+        "Matched: AI agents, agentic"
+      ],
+      "also": []
+    },
+    {
+      "id": "szie8lrvan",
+      "title": "The Pragmatic Engineer in 2026",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "host": "newsletter.pragmaticengineer.com",
+      "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+      "publishedAt": "2026-12-23T13:02:41.000Z",
+      "source": {
+        "id": "pragmatic-engineer",
+        "name": "The Pragmatic Engineer"
+      },
+      "section": "essays",
+      "topic": "industry",
+      "score": 30.2,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "3ieweh0wyz",
+      "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\"",
+      "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+      "host": "pangram.com",
+      "summary": "Pangram 4.2 is an AI detection model released by Pangram Labs. Pangram 4.2 is a retraining of our previous models…",
+      "publishedAt": "2026-12-24T11:10:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 29.7,
+      "reasons": [
+        "Matched: GPT-6"
+      ],
+      "also": []
+    },
+    {
+      "id": "gvs16ong0x",
+      "title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
+      "host": "bloomberg.com",
+      "summary": "Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with more than two million clients…",
+      "publishedAt": "2026-12-24T10:20:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 29.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "tflogyli3k",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "host": "huggingface.co",
+      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 27.9,
+      "reasons": [
+        "90 upvotes on Hugging Face",
+        "Matched: Computer Use, multimodal models"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 90,
+        "arxivId": "2612.35593"
+      }
+    },
+    {
+      "id": "indg0ws7pc",
+      "title": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "host": "openai.com",
+      "summary": "Update on December 23, 2026: We are sharing an interim update to our November report. The most significant update is to OpenAI ECI…",
+      "publishedAt": "2026-12-24T11:30:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.7,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "ah29munzvm",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "host": "theverge.com",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to…",
+      "publishedAt": "2026-12-24T10:50:37.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "tools",
+      "score": 27.6,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "e6fmvtf9pu",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "host": "techcrunch.com",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 27.6,
+      "reasons": [
+        "Matched: Anthropic, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "ps19pbnye9",
+      "title": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins",
+      "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share",
+      "host": "wsj.com",
+      "summary": "The tech giant's close relationship with OpenAI was at odds with the scathing portrayal of founder Sam Altman in ‘Artificial,’ which a smaller studio picked up",
+      "publishedAt": "2026-12-24T07:40:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.8,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "9hywxudd10",
+      "title": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "host": "anthropic.com",
+      "summary": "A shared body of definitions, theorems, and proofs",
+      "publishedAt": "2026-12-24T07:30:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.7,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "agrtenznz9",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "host": "theverge.com",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards…",
+      "publishedAt": "2026-12-23T15:13:22.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 26.7,
+      "reasons": [
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "jlg673cdi1",
+      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+      "host": "infoq.com",
+      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck.",
+      "publishedAt": "2026-12-23T22:00:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 26.4,
+      "reasons": [
+        "Matched: Coding Agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "rle34qjsnd",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "host": "theverge.com",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received…",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 25.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "18d1e1koi5",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "host": "blog.cloudflare.com",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "publishedAt": "2026-12-23T20:11:04.000Z",
+      "source": {
+        "id": "cloudflare-ai",
+        "name": "Cloudflare blog - AI tag"
+      },
+      "section": "automation",
+      "topic": "models",
+      "score": 25.9,
+      "reasons": [
+        "Matched: open-weight, LLMs"
+      ],
+      "also": []
+    },
+    {
+      "id": "caj3t7tw7p",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "host": "blog.github.com",
+      "summary": "New detectors: Secret scanning now alerts you when it detects CrowdStrike CIDs, CrowdStrike Falcon tokens, and GoDaddy personal access tokens in your repositories. Push protection by default: When push protection is enabled, it now blocks Buildkite, Cloudflare, Docker, Firebase, Flickr, GitLab, and Siemens secrets by default.",
+      "publishedAt": "2026-12-23T18:35:45.000Z",
+      "source": {
+        "id": "github-copilot-changelog",
+        "name": "GitHub Changelog - Copilot"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 25.5,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "bdbj8cxlwo",
+      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it",
+      "url": "https://thenewstack.io/claude-opus-5-6-tested/",
+      "host": "thenewstack.io",
+      "summary": "Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 25.1,
+      "reasons": [
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "fkcfu6dv0j",
+      "title": "If You Give a Module a Subtype",
+      "url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+      "host": "blog.polybdenum.com",
+      "summary": "",
+      "publishedAt": "2026-12-24T01:50:45.679Z",
+      "source": {
+        "id": "lobsters-ai",
+        "name": "Lobsters - ai / ml / vibecoding tags"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 25,
+      "reasons": [
+        "10 points · 1 comment on Lobsters"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Lobsters",
+        "url": "https://lobste.rs/s/xertbr/if_you_give_module_subtype",
+        "points": 10,
+        "comments": 1
+      }
+    },
+    {
+      "id": "a9iz6v7mpx",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "host": "theverge.com",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more…",
+      "publishedAt": "2026-12-23T16:07:21.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 24.9,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "168v0ij9pt",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "host": "huggingface.co",
+      "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills…",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 24.9,
+      "reasons": [
+        "79 upvotes on Hugging Face",
+        "Matched: Agentic, coding agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 79,
+        "arxivId": "2612.35514"
+      }
+    },
+    {
+      "id": "t7cspkelyl",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "host": "techcrunch.com",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 24.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "r0cu62ndht",
+      "title": "Hyrum’s law: When AI coding choices become dependencies",
+      "url": "https://thenewstack.io/inferred-behavior-ai-authored-code/",
+      "host": "thenewstack.io",
+      "summary": "AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it.",
+      "publishedAt": "2026-12-23T14:30:00.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 24.5,
+      "reasons": [
+        "Matched: coding agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "szblrlvq2w",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "host": "huggingface.co",
+      "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 24.5,
+      "reasons": [
+        "98 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 98,
+        "arxivId": "2612.36899"
+      }
+    },
+    {
+      "id": "qx0ge2hb0q",
+      "title": "Claude Code 2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "host": "github.com",
+      "summary": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing",
+      "publishedAt": "2026-12-24T03:55:01.000Z",
+      "source": {
+        "id": "gh-claude-code",
+        "name": "Claude Code releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 23.9,
+      "reasons": [
+        "New release",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anthropics/claude-code",
+        "version": "2.1.358"
+      }
+    },
+    {
+      "id": "jfntoybujs",
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "host": "the-decoder.com",
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI.",
+      "publishedAt": "2026-12-24T11:23:16.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 23.7,
+      "reasons": [
+        "Matched: Anthropic, Claude, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "2jzozwf8na",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "host": "arstechnica.com",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "publishedAt": "2026-12-23T18:30:32.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 23.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "n1if9i63o8",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "host": "techcrunch.com",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "publishedAt": "2026-12-23T18:12:10.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 23.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "3arm3rw9pk",
+      "title": "How Event-Driven Workflow Automation Works in Production",
+      "url": "https://blog.n8n.io/event-driven-workflow-automation/",
+      "host": "blog.n8n.io",
+      "summary": "Event-driven workflow automation reacts to events in the moment. Learn how it works, which patterns keep it reliable, and how to build it for production.",
+      "publishedAt": "2026-12-23T16:44:01.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 23.1,
+      "reasons": [
+        "Matched: Workflow Automation"
+      ],
+      "also": []
+    },
+    {
+      "id": "jjmbv6v13v",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "host": "techcrunch.com",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 23.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "39iatylgit",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "host": "arstechnica.com",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "publishedAt": "2026-12-23T16:01:07.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 22.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "bdsboh3ml4",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "url": "https://huggingface.co/papers/2612.30173",
+      "host": "huggingface.co",
+      "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 22.7,
+      "reasons": [
+        "56 upvotes on Hugging Face",
+        "Matched: Agentic, foundation models"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 56,
+        "arxivId": "2612.30173"
+      }
+    },
+    {
+      "id": "9onjpd9tt4",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "host": "theverge.com",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according…",
+      "publishedAt": "2026-12-23T14:03:21.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 22.4,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "1jjos7nucj",
+      "title": "Event Streaming vs. Webhooks: Which Fits Your Architecture?",
+      "url": "https://blog.n8n.io/event-streaming-vs-webhooks/",
+      "host": "blog.n8n.io",
+      "summary": "Compare event streaming versus webhooks. Learn the differences between ordering, scalability, and delivery guarantees to see which one fits your workload.",
+      "publishedAt": "2026-12-23T17:26:33.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 21.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "n3wjj7o2pr",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "host": "arstechnica.com",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "publishedAt": "2026-12-23T17:22:03.000Z",
+      "source": {
+        "id": "arstechnica-ai",
+        "name": "Ars Technica - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 21.2,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "69nx9pyrtd",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "host": "technologyreview.com",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "source": {
+        "id": "mit-tr-ai",
+        "name": "MIT Technology Review - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 21.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": [
+        {
+          "source": "MIT Technology Review - AI",
+          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+        }
+      ]
+    },
+    {
+      "id": "9lhiz52l11",
+      "title": "OpenAI Agents SDK (Python) 0.30.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "host": "github.com",
+      "summary": "configure the input format for initial guardrails (#6951) (f16f532)",
+      "publishedAt": "2026-12-24T08:36:13.000Z",
+      "source": {
+        "id": "gh-openai-agents-python",
+        "name": "OpenAI Agents SDK (Python) releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 21,
+      "reasons": [
+        "New release",
+        "Matched: OpenAI, Agents SDK"
+      ],
+      "also": [],
+      "release": {
+        "repo": "openai/openai-agents-python",
+        "version": "0.30.0"
+      }
+    },
+    {
+      "id": "p8qyngp305",
+      "title": "Integration Testing: Types, Strategies, and Examples",
+      "url": "https://blog.n8n.io/integration-testing/",
+      "host": "blog.n8n.io",
+      "summary": "Learn about integration testing, including different strategies, best practices, and common challenges. Catch failures that individual tests might miss.",
+      "publishedAt": "2026-12-23T15:46:18.000Z",
+      "source": {
+        "id": "n8n-blog",
+        "name": "n8n blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 20.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "cxusrxdk74",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "host": "theverge.com",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before…",
+      "publishedAt": "2026-12-23T12:30:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 20,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "o76m40tuj1",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "host": "the-decoder.com",
+      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program.",
+      "publishedAt": "2026-12-24T11:46:27.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 19.8,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "atao0byyhw",
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "host": "the-decoder.com",
+      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans.",
+      "publishedAt": "2026-12-24T09:55:58.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 19.4,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "rpibfqogou",
+      "title": "Quality gates for AI agents: block a release when evals fail",
+      "url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+      "host": "pydantic.dev",
+      "summary": "Two prompt changes to a support agent approved refunds the policy forbids, and a 90% pass-rate gate passed both every time. How to set eval thresholds that block a release, run them in GitHub Actions, and read each run in Pydantic Logfire.",
+      "publishedAt": "2026-12-24T09:00:00.000Z",
+      "source": {
+        "id": "pydantic-blog",
+        "name": "Pydantic blog"
+      },
+      "section": "automation",
+      "topic": "agents",
+      "score": 19.1,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "c83xttza4f",
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "host": "the-decoder.com",
+      "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits.",
+      "publishedAt": "2026-12-24T08:50:06.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 19.1,
+      "reasons": [
+        "Matched: ChatGPT, Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "4rxz7gqowq",
+      "title": "Developers share 3 ways to keep your AI agents from going rogue",
+      "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+      "host": "theregister.com",
+      "summary": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
+      "publishedAt": "2026-12-23T22:18:13.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 18.5,
+      "reasons": [
+        "Matched: AI agents, OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "lk92ct8t5d",
+      "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+      "host": "theregister.com",
+      "summary": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?",
+      "publishedAt": "2026-12-24T10:03:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 17.4,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "fbm7btfypd",
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "host": "the-decoder.com",
+      "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter calls it \"Leanslop.\"",
+      "publishedAt": "2026-12-24T09:45:30.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "research",
+      "score": 17.3,
+      "reasons": [
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "k9d3qxhzbj",
+      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.35112",
+      "host": "huggingface.co",
+      "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 17.3,
+      "reasons": [
+        "44 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 44,
+        "arxivId": "2612.35112"
+      }
+    },
+    {
+      "id": "b1fsylmvc3",
+      "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
+      "url": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
+      "host": "theregister.com",
+      "summary": "The next in our series of festive database solutions for Christmas present delivery",
+      "publishedAt": "2026-12-24T10:28:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 15.5,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "9vskrqairg",
+      "title": "OpenHands 1.60.0",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0",
+      "host": "github.com",
+      "summary": "feat(factories): read an installed ratio metric card",
+      "publishedAt": "2026-12-24T12:04:44.000Z",
+      "source": {
+        "id": "gh-openhands",
+        "name": "OpenHands releases"
+      },
+      "section": "releases",
+      "topic": "agents",
+      "score": 13.9,
+      "reasons": [
+        "New release",
+        "Matched: OpenHands"
+      ],
+      "also": [],
+      "release": {
+        "repo": "OpenHands/OpenHands",
+        "version": "1.60.0"
+      }
+    },
+    {
+      "id": "q7srfemj70",
+      "title": "Ship an API Release with a Git Tag and the Postman CLI",
+      "url": "https://blog.postman.com/ship-an-api-release-with-a-git-tag-and-the-postman-cli/",
+      "host": "blog.postman.com",
+      "summary": "Deliver an API version with a Git tag: check the tag, smoke test the live API, and run a monitor with the Postman CLI. Clone the repo and try it.",
+      "publishedAt": "2026-12-23T16:00:00.000Z",
+      "source": {
+        "id": "postman-blog",
+        "name": "Postman blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 10.9,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "1w0dlybjhy",
+      "title": "opencode cli-rs-v0.1.0-preview.9",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
+      "host": "github.com",
+      "summary": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download.",
+      "publishedAt": "2026-12-23T17:54:15.000Z",
+      "source": {
+        "id": "gh-opencode",
+        "name": "opencode releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 9.4,
+      "reasons": [
+        "New release",
+        "Matched: opencode"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anomalyco/opencode",
+        "version": "cli-rs-v0.1.0-preview.9"
+      }
+    }
+  ]
+}
