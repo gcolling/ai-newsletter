@@ -1,0 +1,668 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T11:43:56.238Z",
+  "window": {
+    "from": "2026-12-25T12:18:26.212Z",
+    "to": "2026-12-26T11:43:52.199Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "rql06mmrqe",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-25T19:58:31.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 40.9,
+      "reasons": [
+        "402 points · 257 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51053188",
+        "points": 402,
+        "comments": 257
+      }
+    },
+    {
+      "id": "98wvm7tagh",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 39.4,
+      "reasons": [
+        "319 points · 216 comments on Hacker News",
+        "Matched: Anthropic, Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "points": 319,
+        "comments": 216
+      }
+    },
+    {
+      "id": "pvmhcuw2wv",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "host": "simonwillison.net",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet.",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "policy",
+      "score": 36.3,
+      "reasons": [
+        "From a followed writer",
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "7wu20r2kxg",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "host": "lesswrong.com",
+      "summary": "",
+      "publishedAt": "2026-12-25T23:17:07.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 34.6,
+      "reasons": [
+        "210 points · 127 comments on Hacker News",
+        "Matched: LLMs"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51054983",
+        "points": 210,
+        "comments": 127
+      }
+    },
+    {
+      "id": "5jmh9lbugk",
+      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "host": "blog.remote-mcp.com",
+      "summary": "",
+      "publishedAt": "2026-12-25T15:10:08.055Z",
+      "source": {
+        "id": "lobsters-ai",
+        "name": "Lobsters - ai / ml / vibecoding tags"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 33.7,
+      "reasons": [
+        "74 points · 14 comments on Hacker News",
+        "Matched: LLM"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51050198",
+        "points": 74,
+        "comments": 14
+      }
+    },
+    {
+      "id": "je6escwuxm",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "host": "huggingface.co",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks?",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 31.4,
+      "reasons": [
+        "176 upvotes on Hugging Face",
+        "Matched: AI Agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 176,
+        "arxivId": "2612.41450"
+      }
+    },
+    {
+      "id": "6405wkitod",
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/",
+      "host": "infoq.com",
+      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation.",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 29.6,
+      "reasons": [
+        "Matched: LLM"
+      ],
+      "also": []
+    },
+    {
+      "id": "2onqg6pbx0",
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "host": "ytimesy.com",
+      "summary": "",
+      "publishedAt": "2026-12-26T00:25:10.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 29.6,
+      "reasons": [
+        "103 points · 103 comments on Hacker News",
+        "Matched: coding agent"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51055600",
+        "points": 103,
+        "comments": 103
+      }
+    },
+    {
+      "id": "tk9if46tbu",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "host": "artificialanalysis.ai",
+      "summary": "",
+      "publishedAt": "2026-12-26T01:55:21.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 29,
+      "reasons": [
+        "88 points · 100 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51056347",
+        "points": 88,
+        "comments": 100
+      }
+    },
+    {
+      "id": "imyehnx9co",
+      "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "host": "bloomberg.com",
+      "summary": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference…",
+      "publishedAt": "2026-12-26T06:05:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 28.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "8w6pxsk2z6",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "host": "science.org",
+      "summary": "",
+      "publishedAt": "2026-12-26T06:21:09.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 28.1,
+      "reasons": [
+        "73 points · 68 comments on Hacker News",
+        "Matched: LLMs"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51058031",
+        "points": 73,
+        "comments": 68
+      }
+    },
+    {
+      "id": "sydhd6xy1x",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "host": "huggingface.co",
+      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests.",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 27.2,
+      "reasons": [
+        "137 upvotes on Hugging Face",
+        "Matched: Coding Agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 137,
+        "arxivId": "2612.41291"
+      }
+    },
+    {
+      "id": "4dh201461y",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "host": "huggingface.co",
+      "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles.",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 26.9,
+      "reasons": [
+        "79 upvotes on Hugging Face",
+        "Matched: AGI, foundation models"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 79,
+        "arxivId": "2612.31967"
+      }
+    },
+    {
+      "id": "mqdwd54u8m",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "host": "techcrunch.com",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 26.8,
+      "reasons": [
+        "Matched: superintelligence"
+      ],
+      "also": []
+    },
+    {
+      "id": "7639eu5ykc",
+      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
+      "host": "ft.com",
+      "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+      "publishedAt": "2026-12-25T15:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 26.8,
+      "reasons": [
+        "Matched: OpenAI, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "qorurkirkr",
+      "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\"",
+      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "host": "businessinsider.com",
+      "summary": "What's a publisher's journalism worth to an AI company? A new court filing just offered a rare peek behind the curtain.",
+      "publishedAt": "2026-12-26T06:40:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 26.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "dnucnkc34a",
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns",
+      "url": "https://x.com/wufang40615703",
+      "host": "x.com",
+      "summary": "A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns,...",
+      "publishedAt": "2026-12-25T22:40:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 26.7,
+      "reasons": [
+        "Matched: reasoning model, Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "jtwc0qn5n4",
+      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
+      "host": "wsj.com",
+      "summary": "A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million",
+      "publishedAt": "2026-12-26T02:50:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 25.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "so8j3pd1kx",
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-25T16:47:52.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 25,
+      "reasons": [
+        "59 points · 112 comments on Hacker News",
+        "Matched: AGI"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51051239",
+        "points": 59,
+        "comments": 112
+      }
+    },
+    {
+      "id": "doy4s4h6ma",
+      "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work",
+      "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+      "host": "theinformation.com",
+      "summary": "Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards…",
+      "publishedAt": "2026-12-25T13:05:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 24.2,
+      "reasons": [
+        "Matched: Frontier Model"
+      ],
+      "also": []
+    },
+    {
+      "id": "990y5nknbp",
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "host": "the-decoder.com",
+      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions.",
+      "publishedAt": "2026-12-26T08:12:33.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 23.1,
+      "reasons": [
+        "Matched: AI agents, Claude, GPT-6"
+      ],
+      "also": []
+    },
+    {
+      "id": "bvzp0q7m02",
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "host": "huggingface.co",
+      "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable.",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 22.6,
+      "reasons": [
+        "75 upvotes on Hugging Face",
+        "Matched: LLM"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 75,
+        "arxivId": "2612.32186"
+      }
+    },
+    {
+      "id": "bmcqwv8tpy",
+      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "host": "the-decoder.com",
+      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.",
+      "publishedAt": "2026-12-26T09:48:43.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 21.5,
+      "reasons": [
+        "Matched: Deepseek, open-weight, computer use"
+      ],
+      "also": []
+    },
+    {
+      "id": "jdinvky8ih",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "host": "huggingface.co",
+      "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content.",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 21.1,
+      "reasons": [
+        "60 upvotes on Hugging Face",
+        "Matched: coding agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 60,
+        "arxivId": "2612.35524"
+      }
+    },
+    {
+      "id": "q6hy3e0w97",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "host": "the-decoder.com",
+      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive.",
+      "publishedAt": "2026-12-25T19:35:47.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 19.9,
+      "reasons": [
+        "Matched: OpenAI, computer use, AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "g4luazm0xh",
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "host": "the-decoder.com",
+      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic.",
+      "publishedAt": "2026-12-26T09:34:32.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 19.4,
+      "reasons": [
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "6zk5q8yxi6",
+      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "host": "the-decoder.com",
+      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder.",
+      "publishedAt": "2026-12-26T09:34:13.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 19.4,
+      "reasons": [
+        "Matched: Mistral, coding agent"
+      ],
+      "also": []
+    },
+    {
+      "id": "dbzd56dedn",
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "host": "the-decoder.com",
+      "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally.",
+      "publishedAt": "2026-12-26T08:00:06.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 19,
+      "reasons": [
+        "Matched: Qwen"
+      ],
+      "also": []
+    },
+    {
+      "id": "ll48uebmzp",
+      "title": "If you must vibe code, here are some projects we'd like to see",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+      "host": "theregister.com",
+      "summary": "Put the bots to work reviving neglected software and tackling the unglamorous graft programmers leave behind",
+      "publishedAt": "2026-12-26T08:32:00.000Z",
+      "source": {
+        "id": "register-ai",
+        "name": "The Register - AI + ML"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.2,
+      "reasons": [
+        "Matched: vibe code"
+      ],
+      "also": []
+    },
+    {
+      "id": "fknejsqr9z",
+      "title": "Christmas Open Thread: What Is Your Family Using AI For?",
+      "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
+      "host": "404media.co",
+      "summary": "Let us know about your holiday conversations about AI!",
+      "publishedAt": "2026-12-25T17:24:22.000Z",
+      "source": {
+        "id": "404media",
+        "name": "404 Media"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 13.3,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    }
+  ]
+}
