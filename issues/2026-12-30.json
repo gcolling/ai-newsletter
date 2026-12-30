@@ -1,0 +1,1033 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T12:54:20.957Z",
+  "window": {
+    "from": "2026-12-29T13:36:30.782Z",
+    "to": "2026-12-30T12:53:58.486Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 70,
+    "failed": [
+      "the-decoder",
+      "register-ai"
+    ]
+  },
+  "stories": [
+    {
+      "id": "4huzoxwdph",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-29T14:26:54.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 48.1,
+      "reasons": [
+        "969 points · 427 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51104148",
+        "points": 969,
+        "comments": 427
+      }
+    },
+    {
+      "id": "avfv364esn",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 47.6,
+      "reasons": [
+        "707 points · 286 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51114459",
+        "points": 707,
+        "comments": 286
+      }
+    },
+    {
+      "id": "5ro5wdqrsu",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "host": "osano.ai",
+      "summary": "",
+      "publishedAt": "2026-12-29T18:35:08.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 46.1,
+      "reasons": [
+        "735 points · 344 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51107845",
+        "points": 735,
+        "comments": 344
+      }
+    },
+    {
+      "id": "lqi67uf6x5",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-12-29T15:45:09.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 41.7,
+      "reasons": [
+        "548 points · 136 comments on Hacker News",
+        "Matched: Mistral, Gemma"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51105330",
+        "points": 548,
+        "comments": 136
+      }
+    },
+    {
+      "id": "8n9zlharfj",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "host": "simonwillison.net",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 38,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "6okkeey09k",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "host": "schwitzsplinters.blogspot.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T01:09:28.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "models",
+      "score": 37.6,
+      "reasons": [
+        "227 points · 253 comments on Hacker News",
+        "Matched: ChatGPT"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51112813",
+        "points": 227,
+        "comments": 253
+      }
+    },
+    {
+      "id": "l5ylbre3bk",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "host": "latent.space",
+      "summary": "December 29, 2026 — CFP closes tomorrow!",
+      "publishedAt": "2026-12-30T10:40:07.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "industry",
+      "score": 37.4,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "tg4cii2dp7",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "host": "simonwillison.net",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: 3d-printing, ai, openai, generative-ai, llms",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 35.1,
+      "reasons": [
+        "From a followed writer",
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "bdpf5sv3ix",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "host": "unixdigest.com",
+      "summary": "",
+      "publishedAt": "2026-12-29T15:20:13.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 34.7,
+      "reasons": [
+        "254 points · 184 comments on Hacker News",
+        "Matched: vibe coded"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51104927",
+        "points": 254,
+        "comments": 184
+      }
+    },
+    {
+      "id": "kl68aq1ofs",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "host": "simonwillison.net",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.",
+      "publishedAt": "2026-12-30T01:19:23.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 33,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "mm7izfsozc",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram/",
+      "host": "latent.space",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "publishedAt": "2026-12-29T21:57:06.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 32.1,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "a7e399ujiw",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "host": "trinkle23897.github.io",
+      "summary": "",
+      "publishedAt": "2026-12-30T06:35:19.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 32,
+      "reasons": [
+        "154 points · 62 comments on Hacker News",
+        "Matched: Neural Nets"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51115249",
+        "points": 154,
+        "comments": 62
+      }
+    },
+    {
+      "id": "ctpkk4636o",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "host": "simonwillison.net",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 31.8,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "c2zdu4xmmq",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "host": "soullessmusic.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T02:47:06.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 29.9,
+      "reasons": [
+        "100 points · 110 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51113632",
+        "points": 100,
+        "comments": 110
+      }
+    },
+    {
+      "id": "3vm8wpldil",
+      "title": "AI predictions for 2027: frontier labs pull ahead with 100x more compute, RSI causes an \"intelligence takeoff,\" open-weight models fall behind, and more",
+      "url": "https://x.com/mustafasuleyman",
+      "host": "x.com",
+      "summary": "15 Predictions for AI in 2027",
+      "publishedAt": "2026-12-30T09:10:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 29,
+      "reasons": [
+        "Matched: open-weight"
+      ],
+      "also": []
+    },
+    {
+      "id": "1sfp05ypo9",
+      "title": "OpenAI for Developers in 2025",
+      "url": "https://developers.openai.com/blog/openai-for-developers-2025",
+      "host": "developers.openai.com",
+      "summary": "A year-end roundup of the biggest model, API, and platform shifts for building production-grade agents.",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "source": {
+        "id": "openai-developers",
+        "name": "OpenAI Developers blog"
+      },
+      "section": "labs",
+      "topic": "tools",
+      "score": 28.7,
+      "reasons": [
+        "Official announcement",
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "qmpq79sdp3",
+      "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, \"Trust. Earned in drips. Lost in buckets.\"",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "host": "cnbc.com",
+      "summary": "Kyle Mack was halfway through writing a LinkedIn post defending Anthropic's right to restrict how customers use Claude…",
+      "publishedAt": "2026-12-30T07:30:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 28.6,
+      "reasons": [
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "t26l5oci5g",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "host": "theverge.com",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so…",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 28.6,
+      "reasons": [
+        "22 points · 14 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51112390",
+        "points": 22,
+        "comments": 14
+      }
+    },
+    {
+      "id": "17pidc3n0d",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "host": "blog.google",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "source": {
+        "id": "google-gemini",
+        "name": "Google Keyword - Gemini"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 28.4,
+      "reasons": [
+        "Official announcement",
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "6ag2334cup",
+      "title": "How to make your 3D worlds sound better",
+      "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+      "host": "developers.openai.com",
+      "summary": "Create immersive soundscapes with ChatGPT and Codex.",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "id": "openai-developers",
+        "name": "OpenAI Developers blog"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 28,
+      "reasons": [
+        "Official announcement",
+        "Matched: ChatGPT, Codex"
+      ],
+      "also": []
+    },
+    {
+      "id": "3wxy8a63vl",
+      "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "host": "qwen.ai",
+      "summary": "· QwenTeam丨Translations:.体中文",
+      "publishedAt": "2026-12-30T12:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 27.9,
+      "reasons": [
+        "Matched: Qwen"
+      ],
+      "also": []
+    },
+    {
+      "id": "kjai6td2iy",
+      "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up",
+      "url": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the",
+      "host": "redwoodresearch.org",
+      "summary": "US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones.",
+      "publishedAt": "2026-12-30T12:15:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "automation",
+      "score": 27.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "g0g9oui7fh",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "host": "theverge.com",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week…",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 27.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "kl1e47jluy",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "host": "theverge.com",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st…",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "szd520dzuc",
+      "title": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack",
+      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "host": "theguardian.com",
+      "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’",
+      "publishedAt": "2026-12-30T10:55:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "hxpr4n9c0x",
+      "title": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI",
+      "url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&reflink=desktopwebshare_permalink",
+      "host": "wsj.com",
+      "summary": "This was the year math changed forever. So what did AI prove?",
+      "publishedAt": "2026-12-30T10:15:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "48k47d212w",
+      "title": "Can You Master a Tool You Can’t Understand?",
+      "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "host": "dbreunig.com",
+      "summary": "I chased a hunch about Claude’s compaction and found a major change. But how many model releases does it take to turn expertise into superstition?",
+      "publishedAt": "2026-12-29T20:12:00.000Z",
+      "source": {
+        "id": "drew-breunig",
+        "name": "Drew Breunig"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 27.3,
+      "reasons": [
+        "22 points · 5 comments on Hacker News",
+        "From a followed writer",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51110228",
+        "points": 22,
+        "comments": 5
+      }
+    },
+    {
+      "id": "rxtpbvxemu",
+      "title": "Filing: SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment, paying per machine acquired to boost AI chip production in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+      "host": "bloomberg.com",
+      "summary": "SK Hynix Inc. will spend about $7 billion on deep ultraviolet lithography equipment from ASML Holding NV, reflecting an expansion…",
+      "publishedAt": "2026-12-30T09:35:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "swe2gf0pyr",
+      "title": "Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals",
+      "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+      "host": "reuters.com",
+      "summary": "A month after Jensen Huang's abrupt departure and return as Nvidia (NVDA.O) CEO, the chipmaker faces growing competition…",
+      "publishedAt": "2026-12-30T07:00:40.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 26.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "anut8xm6ek",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "host": "blog.google",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "source": {
+        "id": "google-gemini",
+        "name": "Google Keyword - Gemini"
+      },
+      "section": "labs",
+      "topic": "models",
+      "score": 26.4,
+      "reasons": [
+        "Official announcement"
+      ],
+      "also": []
+    },
+    {
+      "id": "hx4641rsqc",
+      "title": "QCon AI New York 2026: The Future of the Engineering Org",
+      "url": "https://www.infoq.com/news/2026/12/future-engineering-org/",
+      "host": "infoq.com",
+      "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers.",
+      "publishedAt": "2026-12-29T18:06:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 25.2,
+      "reasons": [
+        "Matched: coding agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "c2ev4ubl0h",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "host": "techcrunch.com",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 24.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "t7lfev8u07",
+      "title": "Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it",
+      "url": "https://thenewstack.io/claude-opus-vs-fable/",
+      "host": "thenewstack.io",
+      "summary": "Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though",
+      "publishedAt": "2026-12-29T16:30:00.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 24.7,
+      "reasons": [
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "h7ak5ife2z",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "host": "techcrunch.com",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 24.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "gpvjwcyy25",
+      "title": "2026 Interconnects year in review",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "host": "interconnects.ai",
+      "summary": "Four years writing every week about AI.",
+      "publishedAt": "2026-12-29T21:40:05.000Z",
+      "source": {
+        "id": "interconnects",
+        "name": "Interconnects (Nathan Lambert)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 24.1,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "6suu0870fb",
+      "title": "Should you still roll your own AI SRE?",
+      "url": "https://thenewstack.io/diy-ai-sre-limits/",
+      "host": "thenewstack.io",
+      "summary": "Over the summer, Palo Alto Networks’ Cortex XCOR joined The New Stack podcast to argue that companies should try building",
+      "publishedAt": "2026-12-29T17:28:17.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 23,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "9z6aklp377",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "host": "techcrunch.com",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 22.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "cz4wac5qkd",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "host": "techcrunch.com",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 22.6,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "jqk4d5rhx4",
+      "title": "What comes after the IDE?",
+      "url": "https://thenewstack.io/future-ide-coding-agents/",
+      "host": "thenewstack.io",
+      "summary": "Two years ago, AI coding tools were still mostly relegated to autocomplete and a chat pane in an IDE like",
+      "publishedAt": "2026-12-29T15:30:00.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "tools",
+      "score": 22.5,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "h1ih6ki8a2",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "host": "theverge.com",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it…",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 22.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "6lx7ds9t9t",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "host": "techcrunch.com",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 21.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "1cze7a8k2q",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "host": "huggingface.co",
+      "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions.",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 20.8,
+      "reasons": [
+        "77 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 77,
+        "arxivId": "2612.44721"
+      }
+    },
+    {
+      "id": "9get20jfir",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "host": "blog.github.com",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "source": {
+        "id": "github-blog-ai",
+        "name": "GitHub Blog - AI & ML"
+      },
+      "section": "essays",
+      "topic": "agents",
+      "score": 20.1,
+      "reasons": [
+        "44 points · 0 comments on Hacker News",
+        "From a followed writer",
+        "Matched: AI agents"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51106096",
+        "points": 44,
+        "comments": 0
+      }
+    },
+    {
+      "id": "hj4k1ddw02",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "host": "huggingface.co",
+      "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis.",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 19.7,
+      "reasons": [
+        "66 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 66,
+        "arxivId": "2612.45408"
+      }
+    },
+    {
+      "id": "mxcirgw0uw",
+      "title": "How to Keep AI Coding Agents Honest With Deterministic Specs with Naresh Jain",
+      "url": "https://testguild.com/podcast/a618-naresh/",
+      "host": "testguild.com",
+      "summary": "About This Episode: Does adding a harness always make AI coding agents better? Not always, says Naresh Jain of Specmatic…",
+      "publishedAt": "2026-12-30T06:53:27.000Z",
+      "source": {
+        "id": "testguild",
+        "name": "TestGuild"
+      },
+      "section": "automation",
+      "topic": "agents",
+      "score": 18.5,
+      "reasons": [
+        "Matched: Coding Agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "8xczj9f2wu",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "url": "https://huggingface.co/papers/2612.41976",
+      "host": "huggingface.co",
+      "summary": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration.",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 16.5,
+      "reasons": [
+        "24 upvotes on Hugging Face",
+        "Matched: Computer Use"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 24,
+        "arxivId": "2612.41976"
+      }
+    },
+    {
+      "id": "53tmcyyilp",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "host": "huggingface.co",
+      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation.",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 16.3,
+      "reasons": [
+        "36 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 36,
+        "arxivId": "2612.45387"
+      }
+    },
+    {
+      "id": "6yzephyggb",
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "host": "huggingface.co",
+      "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time.",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 15.4,
+      "reasons": [
+        "30 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 30,
+        "arxivId": "2612.42213"
+      }
+    }
+  ]
+}
