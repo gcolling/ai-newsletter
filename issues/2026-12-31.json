@@ -1,0 +1,921 @@
+{
+  "version": 1,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T13:11:38.380Z",
+  "window": {
+    "from": "2026-12-30T12:53:58.486Z",
+    "to": "2026-12-31T13:11:34.229Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "r4ss8b2u2y",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "host": "nytimes.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T18:09:34.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 48.4,
+      "reasons": [
+        "536 points · 428 comments on Hacker News",
+        "Matched: Anthropic, Grok"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51121955",
+        "points": 536,
+        "comments": 428
+      }
+    },
+    {
+      "id": "1b1o8lyy0c",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "host": "jonathanlhuang.com",
+      "summary": "",
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 47.3,
+      "reasons": [
+        "1,071 points · 228 comments on Hacker News",
+        "Matched: LLMs"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51120884",
+        "points": 1071,
+        "comments": 228
+      }
+    },
+    {
+      "id": "5op1cmeheo",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "host": "github.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T08:50:46.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 46.1,
+      "reasons": [
+        "580 points · 214 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51130170",
+        "points": 580,
+        "comments": 214
+      }
+    },
+    {
+      "id": "qwpfhwa35w",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "host": "reddit.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T01:14:32.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 42.3,
+      "reasons": [
+        "555 points · 137 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51127182",
+        "points": 555,
+        "comments": 137
+      }
+    },
+    {
+      "id": "4fn6nccqrj",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "host": "tamilguardian.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T09:16:33.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 40.4,
+      "reasons": [
+        "262 points · 236 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51130327",
+        "points": 262,
+        "comments": 236
+      }
+    },
+    {
+      "id": "57qhembfra",
+      "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones",
+      "url": "https://x.com/darioamodei",
+      "host": "x.com",
+      "summary": "Anthropic is making security its top priority in the new year—we've been reallocating some of our best capabilities staff…",
+      "publishedAt": "2026-12-31T02:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 39.4,
+      "reasons": [
+        "Covered by 2 outlets",
+        "Matched: Anthropic"
+      ],
+      "also": [
+        {
+          "source": "The Decoder",
+          "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+        }
+      ]
+    },
+    {
+      "id": "q9kr150cll",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "host": "latent.space",
+      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "publishedAt": "2026-12-31T06:33:49.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "models",
+      "score": 36.4,
+      "reasons": [
+        "From a followed writer",
+        "Matched: Qwen"
+      ],
+      "also": []
+    },
+    {
+      "id": "4bf5t9n21u",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "host": "latent.space",
+      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "publishedAt": "2026-12-30T22:45:31.000Z",
+      "source": {
+        "id": "latent-space",
+        "name": "Latent Space (incl. AINews)"
+      },
+      "section": "essays",
+      "topic": "agents",
+      "score": 36.4,
+      "reasons": [
+        "From a followed writer",
+        "Matched: AI Agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "rm5uztr7ar",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "host": "newsletter.pragmaticengineer.com",
+      "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "publishedAt": "2026-12-30T16:11:37.000Z",
+      "source": {
+        "id": "pragmatic-engineer",
+        "name": "The Pragmatic Engineer"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 34.8,
+      "reasons": [
+        "From a followed writer",
+        "Matched: Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "fsjai5z4rh",
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "host": "natesilver.net",
+      "summary": "",
+      "publishedAt": "2026-12-30T20:14:05.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 34.7,
+      "reasons": [
+        "193 points · 214 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51123733",
+        "points": 193,
+        "comments": 214
+      }
+    },
+    {
+      "id": "8hc45d9idt",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "host": "hallattorneys.com",
+      "summary": "",
+      "publishedAt": "2026-12-31T05:56:02.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "policy",
+      "score": 34.6,
+      "reasons": [
+        "191 points · 44 comments on Hacker News",
+        "Matched: Anthropic, Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51129158",
+        "points": 191,
+        "comments": 44
+      }
+    },
+    {
+      "id": "6nxo7mc5rt",
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "host": "declauding.org",
+      "summary": "",
+      "publishedAt": "2026-12-31T04:22:03.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 34.4,
+      "reasons": [
+        "272 points · 38 comments on Hacker News",
+        "Matched: Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51128612",
+        "points": 272,
+        "comments": 38
+      }
+    },
+    {
+      "id": "nx2vat61o3",
+      "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+      "url": "https://thenewstack.io/no-claude-license-mitnc/",
+      "host": "thenewstack.io",
+      "summary": "A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
+      "publishedAt": "2026-12-30T16:42:24.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "tools",
+      "score": 32.9,
+      "reasons": [
+        "42 points · 8 comments on Hacker News",
+        "Matched: Claude, Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51122781",
+        "points": 42,
+        "comments": 8
+      }
+    },
+    {
+      "id": "d3c4q5e65n",
+      "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots",
+      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
+      "host": "wsj.com",
+      "summary": "Auto dealers find themselves pitted against AI bots that can't be worn down by the usual tactics",
+      "publishedAt": "2026-12-31T12:25:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 29.8,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "rcldic4m6b",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "host": "magazine.sebastianraschka.com",
+      "summary": "A (Mostly) Technical Recap of 2026’s AI Highlights and My Predictions for 2027",
+      "publishedAt": "2026-12-31T12:06:14.000Z",
+      "source": {
+        "id": "ahead-of-ai",
+        "name": "Ahead of AI (Sebastian Raschka)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 29.7,
+      "reasons": [
+        "From a followed writer",
+        "Matched: LLMs"
+      ],
+      "also": []
+    },
+    {
+      "id": "sizj96wxsy",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/",
+      "host": "infoq.com",
+      "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "source": {
+        "id": "infoq-ai",
+        "name": "InfoQ - AI, ML & Data Engineering"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 29.7,
+      "reasons": [
+        "Matched: AI Agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "gllpzbx8yj",
+      "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more",
+      "url": "https://x.com/davidrbellamy",
+      "host": "x.com",
+      "summary": "I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...",
+      "publishedAt": "2026-12-31T10:45:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 29.4,
+      "reasons": [
+        "Matched: Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "oih6633bzk",
+      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "host": "gnu.org",
+      "summary": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project.",
+      "publishedAt": "2026-12-31T07:19:44.707Z",
+      "source": {
+        "id": "lobsters-ai",
+        "name": "Lobsters - ai / ml / vibecoding tags"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 29,
+      "reasons": [
+        "13 points · 6 comments on Lobsters",
+        "Matched: LLMs"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Lobsters",
+        "url": "https://lobste.rs/s/0fidy2/please_do_not_install_code_generated_by",
+        "points": 13,
+        "comments": 6
+      }
+    },
+    {
+      "id": "r8jjhpewie",
+      "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027",
+      "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
+      "host": "ft.com",
+      "summary": "OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world",
+      "publishedAt": "2026-12-31T07:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 28.6,
+      "reasons": [
+        "Matched: OpenAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "9dvirv4p1v",
+      "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+      "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+      "host": "thenewstack.io",
+      "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with",
+      "publishedAt": "2026-12-30T20:16:11.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 27.8,
+      "reasons": [
+        "Matched: AI agent, MCP"
+      ],
+      "also": []
+    },
+    {
+      "id": "n8klh5mq4v",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "host": "theverge.com",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more…",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 27.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "h20p6azxpo",
+      "title": "244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents",
+      "url": "https://thenewstack.io/github-stars-ai-agents/",
+      "host": "thenewstack.io",
+      "summary": "2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is",
+      "publishedAt": "2026-12-31T00:16:29.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 26.8,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "9u0a9tekp9",
+      "title": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026",
+      "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?accessToken=zwAAAaLK16Q8kdOQdHU1xbRKgNOHH3kvTfVQZg.MEQCIDk-tyuZvvVsx_dUgEMMGepXei5iPxlI_8y-_trzQjKvAiB2eGquNgaYXANeCvWYs_Ng_8lB4seHdpq1YBK1qTAHRg&sharetype=gift&token=b358e486-2da8-4069-a3b0-47524225da53",
+      "host": "ft.com",
+      "summary": "Managers are on track for their worst year since 2022 tech stock sell-off",
+      "publishedAt": "2026-12-31T06:30:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "ek56lv8e6n",
+      "title": "Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt \"normal pricing\"",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition",
+      "host": "bloomberg.com",
+      "summary": "Tesla Stock Faces Rare Yearly Drop as AI, Deal Hopes Atrophy…",
+      "publishedAt": "2026-12-31T05:30:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 26.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "lld0j4eint",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "host": "huggingface.co",
+      "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures.",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 25.9,
+      "reasons": [
+        "90 upvotes on Hugging Face",
+        "Matched: LLM, coding agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 90,
+        "arxivId": "2612.44245"
+      }
+    },
+    {
+      "id": "dcektxrj0i",
+      "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+      "host": "nextgov.com",
+      "summary": "U.S. officials on Wednesday urged organizations to immediately secure systems relying on four categories of cryptography…",
+      "publishedAt": "2026-12-31T00:35:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 24.9,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "orv3l83ahj",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "host": "techcrunch.com",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 24.6,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "nspl7c70jx",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "host": "theverge.com",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4…",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 24.4,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "nviql3w8zj",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "host": "huggingface.co",
+      "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation.",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 23.5,
+      "reasons": [
+        "111 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 111,
+        "arxivId": "2612.45409"
+      }
+    },
+    {
+      "id": "q9oy3e8r71",
+      "title": "Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.",
+      "url": "https://thenewstack.io/google-gemini-code-theft/",
+      "host": "thenewstack.io",
+      "summary": "Twas the night before Christmas. No, really it was! When somewhere at Google, security went wildly wrong. There may not",
+      "publishedAt": "2026-12-30T13:30:00.000Z",
+      "source": {
+        "id": "thenewstack-ai",
+        "name": "The New Stack - AI"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 22.1,
+      "reasons": [
+        "Matched: Gemini"
+      ],
+      "also": []
+    },
+    {
+      "id": "2f1hzpi7hc",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "host": "theverge.com",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among…",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "infra",
+      "score": 22,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "d0fwk5f54a",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "host": "the-decoder.com",
+      "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team.",
+      "publishedAt": "2026-12-31T12:33:29.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 19.8,
+      "reasons": [
+        "Matched: Claude"
+      ],
+      "also": []
+    },
+    {
+      "id": "4jxtywilih",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "host": "huggingface.co",
+      "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable.",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 18.5,
+      "reasons": [
+        "38 upvotes on Hugging Face",
+        "Matched: multimodal model"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 38,
+        "arxivId": "2612.43893"
+      }
+    },
+    {
+      "id": "n0m9lsd2mi",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "host": "huggingface.co",
+      "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks.",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 17.8,
+      "reasons": [
+        "48 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 48,
+        "arxivId": "2612.43788"
+      }
+    },
+    {
+      "id": "m3uuul31uv",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "host": "the-decoder.com",
+      "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people.",
+      "publishedAt": "2026-12-30T17:35:15.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 17.2,
+      "reasons": [
+        "Matched: Grok, Claude, Anthropic"
+      ],
+      "also": []
+    },
+    {
+      "id": "5oby890c5n",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "host": "huggingface.co",
+      "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video.",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 16.1,
+      "reasons": [
+        "35 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 35,
+        "arxivId": "2612.45443"
+      }
+    },
+    {
+      "id": "qedl2kx3jn",
+      "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "host": "the-decoder.com",
+      "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly.",
+      "publishedAt": "2026-12-31T09:55:57.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 15.2,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "tfu7x3iho8",
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "host": "the-decoder.com",
+      "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million.",
+      "publishedAt": "2026-12-30T16:38:56.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 14.9,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "tdo96oqriw",
+      "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "host": "the-decoder.com",
+      "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box.",
+      "publishedAt": "2026-12-30T13:26:54.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 14.1,
+      "reasons": [
+        "Matched: Qwen"
+      ],
+      "also": []
+    },
+    {
+      "id": "rsjv4cbxsv",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "host": "blog.github.com",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "source": {
+        "id": "github-blog-ai",
+        "name": "GitHub Blog - AI & ML"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 12.8,
+      "reasons": [
+        "From a followed writer",
+        "Matched: Coding agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "6lkey0lhyf",
+      "title": "A Software Factory for API Tickets with the Postman Plugin",
+      "url": "https://blog.postman.com/a-software-factory-for-api-tickets-with-the-postman-plugin/",
+      "host": "blog.postman.com",
+      "summary": "Run a ticket through a software factory and let the Postman plugin handle context, simulation and verification. See the real red and green runs.",
+      "publishedAt": "2026-12-30T16:00:42.000Z",
+      "source": {
+        "id": "postman-blog",
+        "name": "Postman blog"
+      },
+      "section": "automation",
+      "topic": "automation",
+      "score": 10.8,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "1or3v7awim",
+      "title": "opencode cli-rs-v0.1.0-preview.11",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+      "host": "github.com",
+      "summary": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download.",
+      "publishedAt": "2026-12-30T21:05:08.000Z",
+      "source": {
+        "id": "gh-opencode",
+        "name": "opencode releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 10,
+      "reasons": [
+        "New release",
+        "Matched: opencode"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anomalyco/opencode",
+        "version": "cli-rs-v0.1.0-preview.11"
+      }
+    }
+  ]
+}
