@@ -1,0 +1,776 @@
+{
+  "version": 1,
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T12:18:54.845Z",
+  "window": {
+    "from": "2027-01-01T13:43:44.573Z",
+    "to": "2027-01-02T12:18:51.083Z"
+  },
+  "sources": {
+    "total": 72,
+    "ok": 72,
+    "failed": []
+  },
+  "stories": [
+    {
+      "id": "nlkwwvtgt1",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "host": "simonwillison.net",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development.",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "source": {
+        "id": "simon-willison-ai",
+        "name": "Simon Willison - ai tag"
+      },
+      "section": "essays",
+      "topic": "agents",
+      "score": 61.6,
+      "reasons": [
+        "303 points · 147 comments on Hacker News",
+        "From a followed writer",
+        "Matched: LLMs, Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51154827",
+        "points": 303,
+        "comments": 147
+      }
+    },
+    {
+      "id": "j8jy2jfqut",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T13:04:49.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 47.4,
+      "reasons": [
+        "573 points · 1,110 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51146328",
+        "points": 573,
+        "comments": 1110
+      }
+    },
+    {
+      "id": "1i01bcb01s",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T14:12:19.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 44.9,
+      "reasons": [
+        "601 points · 529 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "points": 601,
+        "comments": 529
+      }
+    },
+    {
+      "id": "njhqplt38u",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "host": "thereader.mitpress.mit.edu",
+      "summary": "",
+      "publishedAt": "2027-01-01T15:04:49.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 42,
+      "reasons": [
+        "459 points · 404 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51147543",
+        "points": 459,
+        "comments": 404
+      }
+    },
+    {
+      "id": "3yu10qzfj7",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "host": "news.ycombinator.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T12:02:37.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 39.8,
+      "reasons": [
+        "426 points · 292 comments on Hacker News",
+        "Matched: Anthropic"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51145835",
+        "points": 426,
+        "comments": 292
+      }
+    },
+    {
+      "id": "1jqsp7l32n",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "host": "timjansen.id",
+      "summary": "",
+      "publishedAt": "2027-01-01T15:42:20.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 39.3,
+      "reasons": [
+        "407 points · 242 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51147905",
+        "points": 407,
+        "comments": 242
+      }
+    },
+    {
+      "id": "6114a7tmvu",
+      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "host": "support.claude.com",
+      "summary": "We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud.",
+      "publishedAt": "2027-01-01T17:35:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 35.2,
+      "reasons": [
+        "105 points · 5 comments on Hacker News",
+        "Matched: Anthropic, Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51141937",
+        "points": 105,
+        "comments": 5
+      }
+    },
+    {
+      "id": "j538u63nqu",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "host": "twitter.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T17:37:41.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 35.1,
+      "reasons": [
+        "318 points · 101 comments on Hacker News",
+        "Matched: Grok"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51149357",
+        "points": 318,
+        "comments": 101
+      }
+    },
+    {
+      "id": "nt73xv4f0r",
+      "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more",
+      "url": "https://danwang.co/2026-letter/",
+      "host": "danwang.co",
+      "summary": "I've begun to ask my friends what they think AI knows about them. Do the models know as much as a government official, a coworker, or perhaps a spouse?",
+      "publishedAt": "2027-01-02T03:40:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 33.9,
+      "reasons": [
+        "68 points · 10 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51150548",
+        "points": 68,
+        "comments": 10
+      }
+    },
+    {
+      "id": "hfelvbhwhq",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "host": "theverge.com",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it…",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 33.4,
+      "reasons": [
+        "69 points · 13 comments on Hacker News",
+        "Matched: Anthropic, Claude"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51149095",
+        "points": 69,
+        "comments": 13
+      }
+    },
+    {
+      "id": "2llq6zrk9k",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "host": "arxiv.org",
+      "summary": "",
+      "publishedAt": "2027-01-01T20:54:03.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 32.3,
+      "reasons": [
+        "251 points · 47 comments on Hacker News"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51152038",
+        "points": 251,
+        "comments": 47
+      }
+    },
+    {
+      "id": "9jhlxu5xig",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "host": "spacexsi.com",
+      "summary": "",
+      "publishedAt": "2027-01-01T21:44:14.000Z",
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 30.7,
+      "reasons": [
+        "204 points · 39 comments on Hacker News",
+        "Matched: Grok"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51152617",
+        "points": 204,
+        "comments": 39
+      }
+    },
+    {
+      "id": "f5f2kyr89l",
+      "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+      "host": "scmp.com",
+      "summary": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration.",
+      "publishedAt": "2027-01-02T06:35:00.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 28.5,
+      "reasons": [
+        "Matched: open-weight"
+      ],
+      "also": []
+    },
+    {
+      "id": "pn0jmm3cjh",
+      "title": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "host": "techcrunch.com",
+      "summary": "From January through December, AI ignited an investor frenzy, with more startups achieving unicorn status every month.",
+      "publishedAt": "2027-01-02T11:31:15.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 27.8,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "o6tjpnegwo",
+      "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats",
+      "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72",
+      "host": "ft.com",
+      "summary": "Salaries stretch into millions of dollars as demand soars for protection against attacks",
+      "publishedAt": "2027-01-02T07:31:09.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 26.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "owv24roh5z",
+      "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data",
+      "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0",
+      "host": "ft.com",
+      "summary": "The European Commission is planning a review of the bloc's legislation to ensure publishers, musicians and other rights holders get a fair deal",
+      "publishedAt": "2027-01-02T06:01:35.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 26.3,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "fboedfquhm",
+      "title": "My AI Predictions for 2027",
+      "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+      "host": "magazine.sebastianraschka.com",
+      "summary": "Happy New Year!",
+      "publishedAt": "2027-01-02T05:12:57.000Z",
+      "source": {
+        "id": "ahead-of-ai",
+        "name": "Ahead of AI (Sebastian Raschka)"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 26.1,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "c5l2n6laem",
+      "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media",
+      "url": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
+      "host": "apnews.com",
+      "summary": "Trapped in a scam compound in Cambodia, the man was running out of time. A colleague had warned him that the company wanted to sell him.",
+      "publishedAt": "2027-01-02T01:40:01.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "models",
+      "score": 25.2,
+      "reasons": [
+        "Matched: ChatGPT"
+      ],
+      "also": []
+    },
+    {
+      "id": "e7ihagcp9k",
+      "title": "Doing more with less in the age of AI",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "host": "paulox.net",
+      "summary": "",
+      "publishedAt": "2027-01-01T18:20:05.758Z",
+      "source": {
+        "id": "lobsters-ai",
+        "name": "Lobsters - ai / ml / vibecoding tags"
+      },
+      "section": "community",
+      "topic": "tools",
+      "score": 25.1,
+      "reasons": [
+        "10 points · 4 comments on Lobsters"
+      ],
+      "also": [],
+      "discussion": {
+        "site": "Lobsters",
+        "url": "https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai",
+        "points": 10,
+        "comments": 4
+      }
+    },
+    {
+      "id": "74i77qmdgz",
+      "title": "Ten reasons to be optimistic about software engineering and AI",
+      "url": "https://seangoedecke.com/reasons-to-be-optimistic/",
+      "host": "seangoedecke.com",
+      "summary": "In 2018, my job was typing out code. In 2026, I don’t know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for tech companies to pay me at all. It’s easy to be pessimistic about the impact of AI on software engineering, but I think there are also some reasons to be optimistic. Let me try and list ten of them.",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "source": {
+        "id": "sean-goedecke",
+        "name": "Sean Goedecke"
+      },
+      "section": "essays",
+      "topic": "industry",
+      "score": 24.7,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "8e84t511sg",
+      "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "host": "theguardian.com",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing",
+      "publishedAt": "2027-01-01T23:50:02.000Z",
+      "source": {
+        "id": "techmeme",
+        "name": "Techmeme"
+      },
+      "section": "news",
+      "topic": "agents",
+      "score": 24.7,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "9k2oqcftat",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "host": "theverge.com",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone…",
+      "publishedAt": "2027-01-01T21:08:31.000Z",
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge - AI"
+      },
+      "section": "news",
+      "topic": "policy",
+      "score": 24,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "30z6v4tp6i",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "host": "huggingface.co",
+      "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents.",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 22,
+      "reasons": [
+        "50 upvotes on Hugging Face",
+        "Matched: AI agent"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 50,
+        "arxivId": "2612.39189"
+      }
+    },
+    {
+      "id": "8dt3b7oghn",
+      "title": "The Year Coding Became Content",
+      "url": "https://www.dbreunig.com/2027/01/01/the-year-coding-became-content.html",
+      "host": "dbreunig.com",
+      "summary": "In 2026, programming became performance. What changes when software gets an audience to go with the user base?",
+      "publishedAt": "2027-01-01T20:09:00.000Z",
+      "source": {
+        "id": "drew-breunig",
+        "name": "Drew Breunig"
+      },
+      "section": "essays",
+      "topic": "tools",
+      "score": 21.7,
+      "reasons": [
+        "From a followed writer"
+      ],
+      "also": []
+    },
+    {
+      "id": "9ou2ad8o6v",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "host": "huggingface.co",
+      "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate.",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 21.2,
+      "reasons": [
+        "43 upvotes on Hugging Face",
+        "Matched: Open-Weight, Coding agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 43,
+        "arxivId": "2612.48539"
+      }
+    },
+    {
+      "id": "kb7qtgwhid",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "host": "techcrunch.com",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch - AI"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 21.1,
+      "reasons": [
+        "Solid source"
+      ],
+      "also": []
+    },
+    {
+      "id": "rq8c8z05yw",
+      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "host": "the-decoder.com",
+      "summary": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what systems do.",
+      "publishedAt": "2027-01-02T09:46:41.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 19.3,
+      "reasons": [
+        "Matched: Deepmind"
+      ],
+      "also": []
+    },
+    {
+      "id": "kyiglc1qlg",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "host": "huggingface.co",
+      "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both.",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 19.3,
+      "reasons": [
+        "29 upvotes on Hugging Face",
+        "Matched: LLMs, post-training"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 29,
+        "arxivId": "2612.49973"
+      }
+    },
+    {
+      "id": "timyn0b09a",
+      "title": "China's proposed AI law would protect open-source developers from liability",
+      "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+      "host": "the-decoder.com",
+      "summary": "China's sweeping AI bill aims to bolster the country's AI industry, shield open-source developers from some liability, and give authorities the power to shut down AI systems in an emergency. It leaves key questions about copyright and AI training unanswered.",
+      "publishedAt": "2027-01-02T11:21:22.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "tools",
+      "score": 17.7,
+      "reasons": [
+        "Useful source"
+      ],
+      "also": []
+    },
+    {
+      "id": "hbcwszexbm",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "host": "huggingface.co",
+      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks.",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 16.9,
+      "reasons": [
+        "41 upvotes on Hugging Face"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 41,
+        "arxivId": "2612.51192"
+      }
+    },
+    {
+      "id": "9f7yf1oaua",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "host": "huggingface.co",
+      "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning.",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "source": {
+        "id": "hf-papers",
+        "name": "Hugging Face Papers"
+      },
+      "section": "papers",
+      "topic": "research",
+      "score": 16.7,
+      "reasons": [
+        "25 upvotes on Hugging Face",
+        "Matched: Coding Agents"
+      ],
+      "also": [],
+      "paper": {
+        "upvotes": 25,
+        "arxivId": "2612.44359"
+      }
+    },
+    {
+      "id": "fti2ap8u5d",
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "host": "the-decoder.com",
+      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need.",
+      "publishedAt": "2027-01-01T17:12:50.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "automation",
+      "score": 14.9,
+      "reasons": [
+        "Matched: AI agents"
+      ],
+      "also": []
+    },
+    {
+      "id": "mx4k8tonzf",
+      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "host": "the-decoder.com",
+      "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed.",
+      "publishedAt": "2027-01-01T14:58:32.000Z",
+      "source": {
+        "id": "the-decoder",
+        "name": "The Decoder"
+      },
+      "section": "news",
+      "topic": "industry",
+      "score": 14.3,
+      "reasons": [
+        "Matched: xAI"
+      ],
+      "also": []
+    },
+    {
+      "id": "g7ye6buc3j",
+      "title": "opencode cli-rs-v0.1.0-preview.12",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
+      "host": "github.com",
+      "summary": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download.",
+      "publishedAt": "2027-01-01T19:21:34.000Z",
+      "source": {
+        "id": "gh-opencode",
+        "name": "opencode releases"
+      },
+      "section": "releases",
+      "topic": "tools",
+      "score": 9.5,
+      "reasons": [
+        "New release",
+        "Matched: opencode"
+      ],
+      "also": [],
+      "release": {
+        "repo": "anomalyco/opencode",
+        "version": "cli-rs-v0.1.0-preview.12"
+      }
+    }
+  ]
+}
